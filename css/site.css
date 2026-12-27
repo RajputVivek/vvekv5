@@ -184,10 +184,12 @@ h1 span { display: block; }
   color: var(--marigold);
 }
 .answered .said:focus { outline: none; }
+.call-end .said { text-wrap: balance; }
 .answered .said img { width: 1.15em; height: 1.15em; border-radius: 50%; }
 .answered .call blockquote, .answered .said + p { margin-top: 1.5rem; }
 
 .calls-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; }
+.calls-foot p:empty { display: none; }
 .calls-foot .button { background: var(--marigold); color: var(--ink); }
 .calls-foot .button:hover { background: #ffd970; }
 
