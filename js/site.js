@@ -83,9 +83,9 @@
     const score = make("p", "said", agreed === 0 ? "We don’t agree on one." : `We agree on ${agreed} of ${all}.`);
     score.tabIndex = -1;
     const talk = make("p", "", agreed === all
-      ? "We should get on well. What’s the next decision in your own project?"
-      : "The others would make a good first talk. What’s the next decision in your own project?");
-    const act = make("a", "button", "Tell me about your project");
+      ? "We should get on well. What’s the next decision in your own product?"
+      : "The others would make a good first talk. What’s the next decision in your own product?");
+    const act = make("a", "button", "Talk to me about a role");
     act.href = "#contact";
     end.append(score, talk);
     box.insertBefore(end, foot);
