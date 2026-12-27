@@ -121,7 +121,7 @@ h1 span { display: block; }
   grid-area: calls;
   background: var(--marigold);
   color: var(--ink);
-  transition: background-color 0.45s ease, color 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 .calls-in { display: flex; flex-direction: column; gap: 2rem; padding: 2.5rem var(--gutter); }
 .calls-head h2 { font-size: 1.5rem; font-weight: 750; font-stretch: 108%; line-height: 1.2; }
@@ -284,6 +284,7 @@ h2 {
 .roles ul { display: grid; gap: 2.5rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
 .roles h3 { font-size: clamp(1.875rem, 1.4rem + 1.3vw, 2.5rem); font-weight: 780; font-stretch: 112%; line-height: 1.05; letter-spacing: -0.022em; }
 .roles li p { max-width: 26rem; margin-top: 0.75rem; }
+.roles li a { display: inline-block; padding-block: 0.35rem; }
 .roles .act { margin-top: clamp(2.5rem, 5vw, 4rem); }
 
 .contact { background: var(--ink); color: #fff; padding-block: clamp(4rem, 9vw, 8rem); }
@@ -333,7 +334,7 @@ footer a { display: inline-block; padding-block: 0.2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
 /* The end of the six decisions */
