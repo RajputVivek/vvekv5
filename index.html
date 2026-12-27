@@ -4,15 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Vivek Kumar, Product Owner</title>
-  <meta name="description" content="Vivek Kumar is a product owner who takes products from idea to release with AI agents on the build. See CoveApp, Who Took My Sock? and the decisions behind them.">
+  <meta name="description" content="Freelance product owner in Mumbai. Bring me an idea and I get it released, with AI agents on the build. See CoveApp and the game Who Took My Sock?">
   <link rel="canonical" href="https://vvek.dev/">
   <meta name="theme-color" content="#f3f4fa">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/icon-180.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vvek.dev/">
+  <meta property="og:title" content="Vivek Kumar, Product Owner">
+  <meta property="og:description" content="You bring the idea. I get it released.">
+  <meta property="og:image" content="https://vvek.dev/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="You bring the idea. I get it released. Vivek Kumar, Product Owner.">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
   <link rel="stylesheet" href="css/site.css">
   <script>document.documentElement.className = 'js';</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vivek Kumar",
+    "url": "https://vvek.dev/",
+    "image": "https://vvek.dev/images/vivek.webp",
+    "jobTitle": "Product Owner",
+    "email": "mailto:hello@vvek.dev",
+    "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
+    "sameAs": [
+      "https://github.com/RajputVivek",
+      "https://www.linkedin.com/in/vivek-kumar-197564bb/"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the main part</a>
@@ -32,10 +60,10 @@
       </header>
 
       <div class="pitch">
-        <h1><span>AI agents write the code.</span> <span>I decide what ships.</span></h1>
-        <p class="lead">I’m a product owner in Mumbai. This year I took a private messenger to Google Play and a game to its first testers, with AI agents on the build.</p>
+        <h1><span>You bring the idea.</span> <span>I get it released.</span></h1>
+        <p class="lead">I’m a freelance product owner in Mumbai. I plan the product, direct the AI agents that write the code, check their work and see it through to release.</p>
         <p class="act">
-          <a class="button" href="#contact">Talk to me about a role</a>
+          <a class="button" href="#contact">Tell me about your project</a>
         </p>
       </div>
 
@@ -43,7 +71,7 @@
         <div class="calls-in">
           <div class="calls-head">
             <h2 id="calls-title">Make the call</h2>
-            <p>Six real decisions from my two products. You answer first.</p>
+            <p>Six real decisions from my two latest products. You answer first.</p>
           </div>
 
           <ol class="call-list">
@@ -119,8 +147,203 @@
         </li>
       </ul>
     </div>
+
+    <section class="world cove" id="coveapp" aria-labelledby="coveapp-title">
+      <div class="wrap case-open">
+        <div>
+          <h2 id="coveapp-title">CoveApp</h2>
+          <p class="big">A private chat for two people who would rather not swap phone numbers.</p>
+          <p>Writing to someone usually means giving them your number, and they keep it. CoveApp starts with a link instead. It works for one person, once. It’s made for couples and close friends, and for people who buy, sell or rent.</p>
+          <p>Messages are end-to-end encrypted and post-quantum from the start of a chat. Calls are end-to-end encrypted too.</p>
+          <dl class="facts">
+            <div><dt>Out on</dt><dd>Google Play, and in the browser on iPhone and computers</dd></div>
+            <div><dt>My part</dt><dd>Product owner, for every release</dd></div>
+            <div><dt>Built by</dt><dd>AI agents, mostly Claude Code</dd></div>
+          </dl>
+          <p class="act">
+            <a class="button light" href="https://joincove.app">Open CoveApp</a>
+            <a href="https://play.google.com/store/apps/details?id=joincove.app">See it on Google Play</a>
+          </p>
+        </div>
+        <div class="phones">
+          <img src="images/work/coveapp-invite.webp" alt="CoveApp waiting for someone to join: a button to send the invite link, and a QR code." width="678" height="1470" loading="lazy">
+          <img src="images/work/coveapp-chat.webp" alt="A chat in CoveApp. A line at the top says messages are deleted 7 days after they’re sent." width="678" height="1470" loading="lazy">
+        </div>
+      </div>
+
+      <div class="wrap">
+        <h3 class="part">Three decisions that made it</h3>
+        <ul class="decisions">
+          <li>
+            <h4>One link instead of a code and a PIN</h4>
+            <p>The first version asked both people to type a room code and a PIN. Now one person sends a link and the other opens it. If it goes to the wrong person, you cancel it and make a new one.</p>
+          </li>
+          <li>
+            <h4>A chat without an account</h4>
+            <p>You pick a name and start. With no account to log back in to, a new phone needed an answer of its own: an encrypted backup on Android, and chats that move over with a QR code.</p>
+          </li>
+          <li>
+            <h4>Free, all of it</h4>
+            <p>Every feature is open to everyone. People who like CoveApp can chip in, and that unlocks nothing extra.</p>
+          </li>
+        </ul>
+
+        <div class="split">
+          <div>
+            <h3 class="part">What I cut</h3>
+            <ul class="cut">
+              <li><s>Room codes</s></li>
+              <li><s>PINs to join</s></li>
+              <li><s>Sign-up</s></li>
+              <li><s>Link previews</s></li>
+              <li><s>Notes to the developer</s></li>
+            </ul>
+            <p>Each one cost people some effort or some privacy, and CoveApp works without it.</p>
+          </div>
+          <div>
+            <h3 class="part">How it shipped</h3>
+            <p>In small batches, each one tested before I said yes to the release. Since November that makes 33 written release notes and 22 recorded decisions. The latest Android version passed more than 1,100 automated tests.</p>
+            <h3 class="part">What I learned</h3>
+            <p>The first reader from outside sent me five points, and all five were fixed that day. The one I still use: nothing may stand between a person and sending the invite.</p>
+            <p>CoveApp’s site also answers questions people search for, like <a href="https://joincove.app/call-without-number">how to call someone without sharing your number</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="world sock" id="sock" aria-labelledby="sock-title">
+      <h2 id="sock-title"><img src="images/work/sock-hero-1800.webp" srcset="images/work/sock-hero-900.webp 900w, images/work/sock-hero-1800.webp 1800w" sizes="(min-width: 90rem) 90rem, 100vw" alt="Who Took My Sock?" width="1800" height="879" loading="lazy"></h2>
+      <div class="wrap">
+        <div class="sock-open">
+          <div>
+            <p class="big">Every morning one sock is missing. In this game, you’re the one who took it.</p>
+            <p>You play Lint, a fuzzy monster with one very long arm. Reach the sleeping feet, take a sock, and freeze if somebody wakes up. There are 60 short nights in 6 homes, played with one finger, and no internet is needed.</p>
+          </div>
+          <div>
+            <dl class="facts">
+              <div><dt>Status</dt><dd>In testing, coming to Android</dd></div>
+              <div><dt>My part</dt><dd>Product owner</dd></div>
+              <div><dt>Built by</dt><dd>Claude Code agents, down to the scripts that draw the rooms and the monster</dd></div>
+            </dl>
+            <p class="act"><a class="button light" href="https://wtms.vvek.dev">See the game’s page</a></p>
+          </div>
+        </div>
+
+        <ul class="shots">
+          <li><img src="images/work/sock-grandpa.webp" alt="Lint’s pink arm reaches around a sleeping cat to grandpa’s bed. Headline: An arm that never ends." width="540" height="960" loading="lazy"></li>
+          <li><img src="images/work/sock-awake.webp" alt="A child is awake, and Lint’s green arm holds still under a cactus. Headline: Shh! He’s awake. Freeze!" width="540" height="960" loading="lazy"></li>
+          <li><img src="images/work/sock-king.webp" alt="Lint in a castle with a ghost and a sleeping king. Headline: Even kings lose socks." width="540" height="960" loading="lazy"></li>
+          <li><img src="images/work/sock-alien.webp" alt="Lint in a space station, reaching for a green alien’s feet. Headline: Aliens have cold feet." width="540" height="960" loading="lazy"></li>
+        </ul>
+
+        <h3 class="part">Three decisions that made it</h3>
+        <ul class="decisions">
+          <li>
+            <h4>Treat every player as a child</h4>
+            <p>The game never asks for an age or an account. Adverts are fit for all ages, and they aren’t chosen by what a player did before.</p>
+          </li>
+          <li>
+            <h4>A robot plays it first</h4>
+            <p>Before any upload, a test pilot plays all 60 nights. If it gets caught once, there is no upload.</p>
+          </li>
+          <li>
+            <h4>Collect changes, then release</h4>
+            <p>Each release asks every player to update. So changes wait for each other and go out together. I learned that one by making six versions in a day.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="skills wrap" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">Skills you can check</h2>
+      <p class="big">Each of these is something I did on CoveApp or the game.</p>
+
+      <h3 class="part">Working with AI</h3>
+      <dl>
+        <div><dt>Directing AI coding agents</dt><dd>Agents wrote most of the code in both products. I set the goal, chose between their options and approved each release.</dd></div>
+        <div><dt>Running several at once</dt><dd>On CoveApp, separate agents worked on the chat list, the store pictures and a video ad, each with its own brief.</dd></div>
+        <div><dt>Briefs and standing rules</dt><dd>Agents read my rules before they start. The game’s rules fit on one page, and one of them is “Ask before anything is sent to Google Play.”</dd></div>
+        <div><dt>Checking what AI made</dt><dd>Automated tests, a robot player, and my own phone. A test that wasn’t run gets reported as not run.</dd></div>
+        <div><dt>Keeping public words true</dt><dd>CoveApp has tests that fail when a claim it can’t back up gets into its text.</dd></div>
+        <div><dt>Research, design and launch with AI</dt><dd>Keyword research, screens, Google Play pages in English and Hindi, and video ads.</dd></div>
+      </dl>
+
+      <h3 class="part">Owning a product</h3>
+      <dl>
+        <div><dt>Deciding, and writing it down</dt><dd>22 decision records for CoveApp. Each says what was chosen and what it costs, so nobody has to argue it twice.</dd></div>
+        <div><dt>Planning a release</dt><dd>CoveApp’s post-quantum start went to the server, the website and Android in one day, in an order that let running chats carry on.</dd></div>
+        <div><dt>Interfaces, designed and built</dt><dd>I’ve built them for a living since 2021, so I can judge what an agent hands me.</dd></div>
+      </dl>
+    </section>
+
+    <section class="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <h2 id="process-title">How your project would go</h2>
+        <ol>
+          <li><h3>You tell me the idea</h3><p>We agree who it’s for, what the first version does, and what can wait.</p></li>
+          <li><h3>I brief the agents</h3><p>They build in small pieces, and I check each piece before the next.</p></li>
+          <li><h3>You see it grow</h3><p>You get pictures or a version to try on your own phone, in plain words.</p></li>
+          <li><h3>You say yes</h3><p>It goes live when you’re happy with it, and I see the release through.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="about wrap" aria-labelledby="about-title">
+      <img src="images/vivek.webp" alt="Vivek Kumar" width="433" height="484" loading="lazy">
+      <div>
+        <h2 id="about-title">Before this, and alongside it</h2>
+        <p>I’ve been a Senior UI Developer at Select10X, an AI-powered hiring and assessment platform, since January 2022. I build its interface: the assessment player candidates use, the question bank, the self-assessment portal and the HR dashboards. I also led its AI-assisted redesign.</p>
+        <p>I’ve freelanced since 2021, making landing pages and dashboards for small businesses.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-in">
+        <div>
+          <h2 id="contact-title">Tell me about your project</h2>
+          <p class="big">A few lines are enough: what it is, who it’s for and how far you are.</p>
+          <p>I reply within 24 hours. You can also write to <a href="mailto:hello@vvek.dev">hello@vvek.dev</a>.</p>
+          <ul class="links">
+            <li><a href="https://www.linkedin.com/in/vivek-kumar-197564bb/">LinkedIn</a></li>
+            <li><a href="https://github.com/RajputVivek">GitHub</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error" hidden>Please add your name.</p>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="email-error">
+            <p class="error" id="email-error" hidden>Please add an email address I can reply to, like name@example.com.</p>
+          </div>
+          <div class="field">
+            <label for="subject">What it is, in a few words</label>
+            <input type="text" id="subject" name="subject" autocomplete="off" required aria-describedby="subject-error">
+            <p class="error" id="subject-error" hidden>Please add a few words, for example “An app for my shop”.</p>
+          </div>
+          <div class="field">
+            <label for="message">Your project</label>
+            <textarea id="message" name="message" rows="6" required aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error" hidden>Please tell me a little about it.</p>
+          </div>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAADNx9FAC83WvI4fk" data-theme="light" data-size="flexible"></div>
+          <button type="submit" class="button" id="form-btn">Send message</button>
+          <p class="status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
+  <footer class="wrap">
+    <p>Vivek Kumar, Product Owner, Mumbai</p>
+    <p><a href="#main">Back to the top</a></p>
+  </footer>
+
   <script src="js/site.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>
