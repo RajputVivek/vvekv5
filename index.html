@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8" />
@@ -7,20 +7,58 @@
   <title>Vivek K — Senior UI Developer</title>
   <meta name="description"
     content="Vivek K — Senior UI Developer with 4+ years building production-grade interfaces at scale. React, HTML5, CSS3, JavaScript specialist." />
+  <link rel="canonical" href="https://vvek.dev/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vvek.dev/" />
+  <meta property="og:title" content="Vivek K — Senior UI Developer & Product Engineer" />
+  <meta property="og:description"
+    content="Senior UI Engineer focused on designing reliable, high-performance interfaces for production systems used in real hiring workflows." />
+  <meta property="og:image" content="https://vvek.dev/images/vvek-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vivek K — Senior UI Developer" />
+  <meta name="twitter:description"
+    content="Senior UI Engineer focused on designing reliable, high-performance interfaces for production systems used in real hiring workflows." />
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/stylev9.css" />
   <link rel="preconnect" href="https://challenges.cloudflare.com" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vivek K.",
+    "url": "https://vvek.dev",
+    "jobTitle": "Senior UI Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Select10X"
+    },
+    "email": "mailto:hello@vvek.dev",
+    "sameAs": [
+      "https://github.com/RajputVivek",
+      "https://www.linkedin.com/in/vivek-kumar-197564bb/"
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
+  <!-- SKIP TO CONTENT -->
+  <a href="#hero" class="skip-link">Skip to main content</a>
+
   <!-- LOADER -->
-  <div id="loader">
+  <div id="loader" aria-hidden="true">
     <div class="loader-inner">
       <div class="loader-logo">vvek<span class="logo-accent">.dev</span></div>
       <div class="loader-bar">
@@ -29,288 +67,334 @@
     </div>
   </div>
 
-  <!-- CUSTOM CURSOR -->
-  <div id="cursor-dot"></div>
-  <div id="cursor-ring"></div>
-
   <!-- NAV -->
-  <nav id="navbar">
+  <nav id="navbar" aria-label="Primary Navigation">
     <div class="nav-inner">
       <a href="/" class="nav-brand">
         <div class="nav-logo">
           vvek<span class="logo-accent">.dev</span>
         </div>
       </a>
+
+      <div class="nav-status-pill" aria-hidden="true">
+        <span class="badge-pulse"></span>
+        <span>Mumbai · Open to Remote</span>
+      </div>
+
       <ul class="nav-links">
         <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#thinking" class="nav-link">Philosophy</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#projects" class="nav-link">Work</a></li>
+        <li><a href="#demo" class="nav-link">Playground</a></li>
         <li><a href="#building" class="nav-link">Building</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <a href="resume.pdf" target="_blank" class="nav-cta">Résumé</a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-switch-btn" id="nav-theme-toggle" aria-label="Toggle color theme" title="Toggle Daylight / Night Mode">
+          <i class="fas fa-moon" id="nav-theme-icon"></i>
+        </button>
+        <a href="resume.pdf" target="_blank" rel="noopener" class="nav-cta">Résumé</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
     <div class="mobile-menu" id="mobile-menu">
       <a href="#about" class="mobile-link">About</a>
+      <a href="#thinking" class="mobile-link">Philosophy</a>
       <a href="#skills" class="mobile-link">Skills</a>
       <a href="#experience" class="mobile-link">Experience</a>
       <a href="#projects" class="mobile-link">Work</a>
+      <a href="#demo" class="mobile-link">Playground</a>
       <a href="#building" class="mobile-link">Building</a>
       <a href="#contact" class="mobile-link">Contact</a>
+      <a href="resume.pdf" target="_blank" rel="noopener" class="mobile-link mobile-resume-link">Download Résumé (PDF)</a>
     </div>
   </nav>
 
   <main>
 
-    <!-- ====== HERO ====== -->
+    <!-- ====== HERO & FEATURED PRODUCT (JOINCOVE) ====== -->
     <section id="hero">
-      <canvas id="particles-canvas"></canvas>
-      <div class="orb orb-1"></div>
-      <div class="orb orb-2"></div>
-      <div class="orb orb-3"></div>
+      <div class="container">
 
-      <div class="hero-inner">
+        <!-- Architectural Top Editorial Masthead -->
+        <div class="hero-masthead">
 
-        <!-- Left: copy -->
-        <div class="hero-copy">
-          <div class="hero-badge reveal-up">
-            <span class="badge-pulse"></span>
-            Available for new opportunities
-          </div>
-
-          <h1 class="hero-title reveal-up">
-            <span class="hero-hi">Hey, I'm</span>
-            <span class="hero-name">Vivek K.</span>
-          </h1>
-
-          <p class="hero-role reveal-up">
-            I build <span id="typed-text" class="typed-word">product-grade interfaces that scale with real
-              users</span><span class="type-cursor">|</span>
-          </p>
-
-          <p class="hero-bio reveal-up">
-            Senior UI Engineer focused on designing reliable, high-performance interfaces for production systems used in
-            real hiring workflows.
-          </p>
-          <p class="text-gray-500 form-group footer-copy">Designed and shipped assessment systems handling thousands of
-            candidate sessions across production hiring environments.</p>
-
-          <!-- Hero impact bar -->
-          <div class="hero-impact reveal-up">
-            <div class="impact-chip"><span class="ic-num">40%</span><span class="ic-label">Bundle size reduction</span>
+          <!-- Left Column: Identity & Value Proposition -->
+          <div class="hero-copy">
+            <div class="hero-badge reveal-up">
+              <span class="badge-pulse"></span>
+              Available for new opportunities
             </div>
-            <div class="impact-divider"></div>
-            <div class="impact-chip"><span class="ic-num">20+</span><span class="ic-label">Modules shipped</span></div>
-            <div class="impact-divider"></div>
-            <div class="impact-chip"><span class="ic-num">4+</span><span class="ic-label">Years in production</span>
+
+            <h1 class="hero-title reveal-up">
+              <span class="hero-hi">Hey, I'm</span>
+              <span class="hero-name">Vivek K.</span>
+            </h1>
+
+            <p class="hero-role reveal-up">
+              I build <span id="typed-text" class="typed-word">product-grade interfaces that scale with real users</span><span class="type-cursor" aria-hidden="true">|</span>
+            </p>
+
+            <p class="hero-bio reveal-up">
+              Senior UI Engineer focused on designing reliable, high-performance interfaces for production systems used in
+              real hiring workflows.
+            </p>
+
+            <div class="hero-btns reveal-up">
+              <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> View My Work</a>
+              <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Let's Talk</a>
             </div>
-          </div>
 
-          <div class="hero-btns reveal-up">
-            <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> View My Work</a>
-            <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Let's Talk</a>
-          </div>
-
-          <div class="hero-socials reveal-up">
-            <a href="https://github.com/" target="_blank" rel="noopener" class="soc-link" aria-label="GitHub"><i
-                class="fab fa-github"></i></a>
-            <a href="https://linkedin.com/in/" target="_blank" rel="noopener" class="soc-link" aria-label="LinkedIn"><i
-                class="fab fa-linkedin-in"></i></a>
-            <a href="https://twitter.com/" target="_blank" rel="noopener" class="soc-link" aria-label="Twitter"><i
-                class="fab fa-twitter"></i></a>
-            <a href="mailto:hello@vvek.dev" class="soc-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
-          </div>
-        </div>
-
-        <!-- Right: JoinCove Showcase -->
-        <!-- Right: JoinCove Showcase -->
-        <div class="hero-product-showcase reveal-right">
-          <!-- Ambient Background Elements -->
-          <div class="showcase-ambient-glow"></div>
-          <div class="showcase-ambient-highlight"></div>
-          <div class="showcase-noise"></div>
-
-          <div class="showcase-header">
-            <div class="product-badge">SHIPPED &bull; JUNE 2026</div>
-            <h2 class="product-title">
-              <img src="images/cove.png" alt="Cove Logo" class="cove-title-logo">
-              JoinCove
-            </h2>
-            <p class="product-subtitle">Private conversations. No accounts. No history.</p>
-            <p class="product-microcopy">A production-ready communication platform designed from scratch.</p>
-
-            <div class="product-tech-chips">
-              <span class="tech-chip">Privacy First</span>
-              <span class="tech-chip">Anonymous by Design</span>
-              <span class="tech-chip">React</span>
-              <span class="tech-chip">Cloudflare</span>
-              <span class="tech-chip">WebRTC</span>
-              <span class="tech-chip">Zero Knowledge</span>
+            <div class="hero-socials reveal-up">
+              <a href="https://github.com/RajputVivek" target="_blank" rel="noopener" class="soc-link" aria-label="GitHub"><i
+                  class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/vivek-kumar-197564bb/" target="_blank" rel="noopener" class="soc-link" aria-label="LinkedIn"><i
+                  class="fab fa-linkedin-in"></i></a>
+              <a href="https://twitter.com/" target="_blank" rel="noopener" class="soc-link" aria-label="Twitter"><i
+                  class="fab fa-twitter"></i></a>
+              <a href="mailto:hello@vvek.dev" class="soc-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
             </div>
           </div>
 
-          <div class="showcase-visuals">
-            <div class="showcase-browser" id="product-slideshow">
-              <div class="browser-top">
-                <span class="browser-dot close"></span>
-                <span class="browser-dot minimize"></span>
-                <span class="browser-dot expand"></span>
+          <!-- Right Column: Production Proof Ledger -->
+          <aside class="hero-ledger reveal-up" aria-label="Production Impact Summary">
+            <div class="ledger-header">
+              <span class="ledger-title">Production Track Record</span>
+              <span class="ledger-loc">Select10X · Independent</span>
+            </div>
+
+            <div class="hero-impact">
+              <div class="impact-chip">
+                <span class="ic-num">40%</span>
+                <span class="ic-label">Bundle size reduction</span>
               </div>
-              <div class="browser-content">
-                <!-- 1. Home Snapshot -->
-                <div class="browser-ss cove-snapshot snapshot-home active">
-                  <div class="c-main">
-                    <div class="c-left">
-                      <h1 class="c-hero-title">Private conversations.<br>No accounts.<br>No history.</h1>
-                      <div class="c-features">
-                        <div class="c-feat"><span>🔒</span> End-to-end encrypted</div>
-                        <div class="c-feat"><span>🎥</span> Secure Voice & Video Calls</div>
-                        <div class="c-feat"><span>🗑️</span> Messages disappear</div>
-                        <div class="c-feat"><span>👤</span> No account required</div>
-                        <div class="c-feat"><span>📱</span> No phone number</div>
-                        <div class="c-feat"><span>🛡️</span> Zero-knowledge architecture</div>
-                      </div>
-                      <div class="c-connect-box">
-                        <div class="c-connect-title">🔒 How to connect</div>
-                        <div class="c-steps">
-                          <span class="c-step"><span class="c-num">1</span> Room ID</span> <span
-                            class="c-arr">&rarr;</span>
-                          <span class="c-step"><span class="c-num">2</span> Private PIN</span> <span
-                            class="c-arr">&rarr;</span>
-                          <span class="c-step"><span class="c-num">3</span> Share both</span>
-                        </div>
-                        <p class="c-connect-desc">Only someone who enters the <strong>exact same Room ID and Private
-                            PIN</strong> can join your conversation.</p>
-                      </div>
-                      <div class="c-actions">
-                        <div class="c-btn-primary">Join Cove</div>
-                        <div class="c-btn-secondary">🔒 How to Connect &rarr;</div>
-                      </div>
-                      <div class="c-footer-text">
-                        No Signup &bull; No Phone Number &bull; No Ads &bull; No Tracking &bull; No History
-                      </div>
-                    </div>
-                    <div class="c-right">
-                      <div class="c-card">
-                        <div class="c-card-logo"><img src="images/cove.png" alt="Cove Logo" class="c-card-logo-img">
-                        </div>
-                        <!-- <h2 class="c-card-title">Cove</h2> -->
-                        <p class="c-card-sub"><strong>Encrypted before it leaves your device.</strong><br>Private
-                          conversations. No accounts. No history.</p>
-                        <div class="c-form">
-                          <label>Display Name</label>
-                          <div class="c-input type-name">&nbsp;</div>
-                          <label>Your Space (Room Name)</label>
-                          <div class="c-input type-room">&nbsp;</div>
-                          <label>Private PIN</label>
-                          <div class="c-input type-pin">&nbsp;</div>
-                          <div class="c-btn-card btn-click">Join Room &rarr;</div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+              <div class="impact-divider"></div>
+              <div class="impact-chip">
+                <span class="ic-num">20+</span>
+                <span class="ic-label">Modules shipped</span>
+              </div>
+              <div class="impact-divider"></div>
+              <div class="impact-chip">
+                <span class="ic-num">4+</span>
+                <span class="ic-label">Years in production</span>
+              </div>
+            </div>
+
+            <p class="hero-proof-note">
+              Designed and shipped assessment systems handling thousands of
+              candidate sessions across production hiring environments.
+            </p>
+
+            <div class="ledger-profile-strip">
+              <img src="images/vivek-photo.png" alt="Vivek K." class="ledger-avatar" width="44" height="44" />
+              <div class="ledger-profile-meta">
+                <strong>Sole Frontend Architect at Select10X</strong>
+                <span>Owning UI architecture, design systems &amp; delivery</span>
+              </div>
+            </div>
+          </aside>
+
+        </div><!-- /.hero-masthead -->
+
+        <!-- Featured Product Stage: JoinCove -->
+        <div class="hero-product-showcase reveal-up" id="joincove-showcase">
+          <div class="showcase-stage-bar">
+            <div class="stage-bar-left">
+              <span class="product-badge">SHIPPED &bull; JUNE 2026</span>
+              <span class="stage-bar-cat">Featured Independent Product</span>
+            </div>
+            <div class="stage-slide-controls" role="tablist" aria-label="JoinCove Interface Views">
+              <button type="button" class="stage-tab active" data-slide="0" role="tab" aria-selected="true">01. Architecture &amp; Entry</button>
+              <button type="button" class="stage-tab" data-slide="1" role="tab" aria-selected="false">02. Zero-Knowledge Auth</button>
+              <button type="button" class="stage-tab" data-slide="2" role="tab" aria-selected="false">03. Ephemeral Room</button>
+            </div>
+          </div>
+
+          <div class="showcase-body">
+            <!-- Left Narrative Column -->
+            <div class="showcase-header">
+              <h2 class="product-title">
+                <img src="images/cove.png" alt="Cove Logo" class="cove-title-logo" width="48" height="48">
+                JoinCove
+              </h2>
+              <p class="product-subtitle">Private conversations. No accounts. No history.</p>
+              <p class="product-microcopy">A production-ready communication platform designed from scratch.</p>
+
+              <div class="product-tech-chips">
+                <span class="tech-chip">Privacy First</span>
+                <span class="tech-chip">Anonymous by Design</span>
+                <span class="tech-chip">React</span>
+                <span class="tech-chip">Cloudflare</span>
+                <span class="tech-chip">WebRTC</span>
+                <span class="tech-chip">Zero Knowledge</span>
+              </div>
+
+              <div class="cove-highlights-list">
+                <div class="float-badge f-badge-1">🔒 End-to-End Encryption</div>
+                <div class="float-badge f-badge-2">👤 No Accounts</div>
+                <div class="float-badge f-badge-3">🗑️ No History</div>
+                <div class="float-badge f-badge-4">🎥 Secure Voice &amp; Video</div>
+                <div class="float-badge f-badge-5">🛡️ Zero Knowledge</div>
+              </div>
+
+              <div class="showcase-footer">
+                <div class="product-cta">
+                  <a href="https://joincove.app" target="_blank" rel="noopener" class="btn cove-btn">Launch Cove &rarr;</a>
+                  <button type="button" class="btn cove-btn-outline cs-expand-btn" data-target="cs-modal-3">View Build Story</button>
                 </div>
 
-                <!-- 2. Login Snapshot -->
-                <div class="browser-ss cove-snapshot snapshot-login">
-                  <div class="c-card">
-                    <div class="c-card-logo"><img src="images/cove.png" alt="Cove Logo" class="c-card-logo-img"></div>
-                    <!-- <h2 class="c-card-title">Cove</h2> -->
-                    <p class="c-card-sub"><strong>Encrypted before it leaves your device.</strong><br>Private
-                      conversations. No accounts. No history.</p>
-                    <div class="c-form">
-                      <label>Display Name</label>
-                      <div class="c-input type-name">&nbsp;</div>
-                      <label>Your Space (Room Name)</label>
-                      <div class="c-input type-room">&nbsp;</div>
-                      <label>Private PIN</label>
-                      <div class="c-input type-pin">&nbsp;</div>
-                      <div class="c-btn-card btn-click">Join Room &rarr;</div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- 3. Chat Snapshot -->
-                <div class="browser-ss cove-snapshot snapshot-chat">
-                  <div class="chat-header">
-                    <div class="chat-room-name">Room: moonl...</div>
-                    <div class="chat-header-actions">
-                      <div class="chat-status"><span class="status-dot"></span> Online</div>
-                      <div class="chat-icon"><i class="fas fa-phone-alt"></i></div>
-                      <div class="chat-icon"><i class="fas fa-video-slash"></i></div>
-                      <div class="chat-icon active-icon"><i class="fas fa-pen"></i></div>
-                      <div class="chat-btn-leave"><i class="fas fa-sign-out-alt"></i> Leave</div>
-                      <div class="chat-icon"><i class="fas fa-ellipsis-v"></i></div>
-                    </div>
-                  </div>
-                  <div class="chat-messages">
-                    <div class="msg-group msg-left">
-                      <div class="msg-author">vivek 👑</div>
-                      <div class="msg-bubble">Hi</div>
-                    </div>
-                    <div class="msg-group msg-right">
-                      <div class="msg-author">You</div>
-                      <div class="msg-bubble msg-purple">Hello</div>
-                    </div>
-                    <div class="msg-group msg-left">
-                      <div class="msg-author">Vivek 👑</div>
-                      <div class="msg-bubble">Party Tonight?</div>
-                      <div class="msg-meta burn-counter-1"></div>
-                    </div>
-                    <div class="msg-group msg-right">
-                      <div class="msg-author">You</div>
-                      <div class="msg-bubble msg-purple">Yayyy!</div>
-                      <div class="msg-meta msg-meta-right burn-counter-2"></div>
-                    </div>
-                    <div class="no-messages">No messages</div>
-                  </div>
-                  <div class="chat-input-area">
-                    <div class="chat-input-wrapper">
-                      <div class="chat-input-icon"><i class="fas fa-paperclip"></i></div>
-                      <div class="chat-input-icon"><i class="far fa-smile"></i></div>
-                      <div class="chat-input-text">Type a message...</div>
-                      <div class="chat-input-send"><i class="fas fa-paper-plane"></i></div>
-                    </div>
+                <div class="builder-signature">
+                  <img src="images/vivek-photo.png" alt="Vivek K." class="builder-photo" width="32" height="32">
+                  <div class="builder-text">
+                    <span class="builder-name">Designed &amp; Engineered</span>
+                    <span class="builder-roles">Vivek K.</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- Floating Badges over the browser -->
-            <div class="float-badge f-badge-1">🔒 End-to-End Encryption</div>
-            <div class="float-badge f-badge-2">👤 No Accounts</div>
-            <div class="float-badge f-badge-3">🗑️ No History</div>
-            <div class="float-badge f-badge-4">🎥 Secure Voice & Video</div>
-            <div class="float-badge f-badge-5">🛡️ Zero Knowledge</div>
-          </div>
+            <!-- Right Interactive Browser Preview -->
+            <div class="showcase-visuals">
+              <div class="showcase-browser" id="product-slideshow">
+                <div class="browser-top">
+                  <div class="browser-dots">
+                    <span class="browser-dot close"></span>
+                    <span class="browser-dot minimize"></span>
+                    <span class="browser-dot expand"></span>
+                  </div>
+                  <div class="browser-address">
+                    <i class="fas fa-lock"></i> joincove.app
+                  </div>
+                  <div class="browser-live-indicator">
+                    <span class="status-dot"></span> P2P WebRTC
+                  </div>
+                </div>
+                <div class="browser-content">
+                  <!-- 1. Home Snapshot -->
+                  <div class="browser-ss cove-snapshot snapshot-home active" data-slide-panel="0">
+                    <div class="c-main">
+                      <div class="c-left">
+                        <h3 class="c-hero-title">Private conversations.<br>No accounts.<br>No history.</h3>
+                        <div class="c-features">
+                          <div class="c-feat"><span>🔒</span> End-to-end encrypted</div>
+                          <div class="c-feat"><span>🎥</span> Secure Voice &amp; Video Calls</div>
+                          <div class="c-feat"><span>🗑️</span> Messages disappear</div>
+                          <div class="c-feat"><span>👤</span> No account required</div>
+                          <div class="c-feat"><span>📱</span> No phone number</div>
+                          <div class="c-feat"><span>🛡️</span> Zero-knowledge architecture</div>
+                        </div>
+                        <div class="c-connect-box">
+                          <div class="c-connect-title">🔒 How to connect</div>
+                          <div class="c-steps">
+                            <span class="c-step"><span class="c-num">1</span> Room ID</span> <span
+                              class="c-arr">&rarr;</span>
+                            <span class="c-step"><span class="c-num">2</span> Private PIN</span> <span
+                              class="c-arr">&rarr;</span>
+                            <span class="c-step"><span class="c-num">3</span> Share both</span>
+                          </div>
+                          <p class="c-connect-desc">Only someone who enters the <strong>exact same Room ID and Private
+                              PIN</strong> can join your conversation.</p>
+                        </div>
+                        <div class="c-actions">
+                          <div class="c-btn-primary">Join Cove</div>
+                          <div class="c-btn-secondary">🔒 How to Connect &rarr;</div>
+                        </div>
+                        <div class="c-footer-text">
+                          No Signup &bull; No Phone Number &bull; No Ads &bull; No Tracking &bull; No History
+                        </div>
+                      </div>
+                      <div class="c-right">
+                        <div class="c-card">
+                          <div class="c-card-logo"><img src="images/cove.png" alt="Cove Logo" class="c-card-logo-img">
+                          </div>
+                          <p class="c-card-sub"><strong>Encrypted before it leaves your device.</strong><br>Private
+                            conversations. No accounts. No history.</p>
+                          <div class="c-form">
+                            <label>Display Name</label>
+                            <div class="c-input type-name">&nbsp;</div>
+                            <label>Your Space (Room Name)</label>
+                            <div class="c-input type-room">&nbsp;</div>
+                            <label>Private PIN</label>
+                            <div class="c-input type-pin">&nbsp;</div>
+                            <div class="c-btn-card btn-click">Join Room &rarr;</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
 
-          <div class="showcase-footer">
-            <div class="product-cta">
-              <a href="https://joincove.app" target="_blank" class="btn cove-btn">Launch Cove &rarr;</a>
-              <button class="btn cove-btn-outline cs-expand-btn" data-target="cs-modal-3">View Build Story</button>
-            </div>
+                  <!-- 2. Login Snapshot -->
+                  <div class="browser-ss cove-snapshot snapshot-login" data-slide-panel="1">
+                    <div class="c-card">
+                      <div class="c-card-logo"><img src="images/cove.png" alt="Cove Logo" class="c-card-logo-img"></div>
+                      <p class="c-card-sub"><strong>Encrypted before it leaves your device.</strong><br>Private
+                        conversations. No accounts. No history.</p>
+                      <div class="c-form">
+                        <label>Display Name</label>
+                        <div class="c-input type-name">&nbsp;</div>
+                        <label>Your Space (Room Name)</label>
+                        <div class="c-input type-room">&nbsp;</div>
+                        <label>Private PIN</label>
+                        <div class="c-input type-pin">&nbsp;</div>
+                        <div class="c-btn-card btn-click">Join Room &rarr;</div>
+                      </div>
+                    </div>
+                  </div>
 
-            <div class="builder-signature">
-              <img src="images/vivek-photo.png" alt="Vivek K." class="builder-photo">
-              <div class="builder-text">
-                <span class="builder-name">Designed & Engineered</span>
-                <span class="builder-roles">Vivek K.</span>
+                  <!-- 3. Chat Snapshot -->
+                  <div class="browser-ss cove-snapshot snapshot-chat" data-slide-panel="2">
+                    <div class="chat-header">
+                      <div class="chat-room-name">Room: moonl...</div>
+                      <div class="chat-header-actions">
+                        <div class="chat-status"><span class="status-dot"></span> Online</div>
+                        <div class="chat-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="chat-icon"><i class="fas fa-video-slash"></i></div>
+                        <div class="chat-icon active-icon"><i class="fas fa-pen"></i></div>
+                        <div class="chat-btn-leave"><i class="fas fa-sign-out-alt"></i> Leave</div>
+                        <div class="chat-icon"><i class="fas fa-ellipsis-v"></i></div>
+                      </div>
+                    </div>
+                    <div class="chat-messages">
+                      <div class="msg-group msg-left">
+                        <div class="msg-author">vivek 👑</div>
+                        <div class="msg-bubble">Hi</div>
+                      </div>
+                      <div class="msg-group msg-right">
+                        <div class="msg-author">You</div>
+                        <div class="msg-bubble msg-purple">Hello</div>
+                      </div>
+                      <div class="msg-group msg-left">
+                        <div class="msg-author">Vivek 👑</div>
+                        <div class="msg-bubble">Party Tonight?</div>
+                        <div class="msg-meta burn-counter-1"></div>
+                      </div>
+                      <div class="msg-group msg-right">
+                        <div class="msg-author">You</div>
+                        <div class="msg-bubble msg-purple">Yayyy!</div>
+                        <div class="msg-meta msg-meta-right burn-counter-2"></div>
+                      </div>
+                      <div class="no-messages">No messages</div>
+                    </div>
+                    <div class="chat-input-area">
+                      <div class="chat-input-wrapper">
+                        <div class="chat-input-icon"><i class="fas fa-paperclip"></i></div>
+                        <div class="chat-input-icon"><i class="far fa-smile"></i></div>
+                        <div class="chat-input-text">Type a message...</div>
+                        <div class="chat-input-send"><i class="fas fa-paper-plane"></i></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        </div><!-- /.hero-product-showcase -->
 
-      </div><!-- /.hero-inner -->
-
-      <div class="scroll-hint">
-        <span>Scroll</span>
-        <div class="scroll-track">
-          <div class="scroll-thumb"></div>
-        </div>
       </div>
     </section>
 
@@ -318,8 +402,8 @@
     <section id="about" class="section">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">01 — Who I Am</span>
-          <h2 class="sec-title">Engineering interfaces for <br> <em>real-world systems</em></h2>
+          <span class="sec-label">Who I Am</span>
+          <h2 class="sec-title">Engineering interfaces for <em>real-world systems</em></h2>
         </div>
 
         <div class="about-grid">
@@ -340,7 +424,7 @@
             </p>
 
             <div class="about-actions">
-              <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-download"></i> Download Resume</a>
+              <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-download"></i> Download Resume</a>
               <a href="#experience" class="btn btn-outline btn-sm">See My Journey <i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
@@ -348,23 +432,27 @@
           <div class="about-right reveal-right">
             <div class="stats-grid">
               <div class="stat-card">
-                <div class="stat-num" data-count="4">0</div>
-                <div class="stat-plus">+Years</div>
+                <div class="stat-top">
+                  <span class="stat-num" data-count="4">4</span><span class="stat-plus">+Years</span>
+                </div>
                 <div class="stat-desc">Professional Experience</div>
               </div>
               <div class="stat-card">
-                <div class="stat-num" data-count="20">0</div>
-                <div class="stat-plus">+ Projects</div>
+                <div class="stat-top">
+                  <span class="stat-num" data-count="20">20</span><span class="stat-plus">+ Projects</span>
+                </div>
                 <div class="stat-desc">Shipped to Production</div>
               </div>
               <div class="stat-card">
-                <div class="stat-num" data-count="40">0</div>
-                <div class="stat-plus">% Less</div>
+                <div class="stat-top">
+                  <span class="stat-num" data-count="40">40</span><span class="stat-plus">% Less</span>
+                </div>
                 <div class="stat-desc">Bundle After Migration</div>
               </div>
               <div class="stat-card">
-                <div class="stat-num" data-count="10">0</div>
-                <div class="stat-plus">K+</div>
+                <div class="stat-top">
+                  <span class="stat-num" data-count="10">10</span><span class="stat-plus">K+</span>
+                </div>
                 <div class="stat-desc">Candidate Sessions Supported</div>
               </div>
             </div>
@@ -383,61 +471,86 @@
     <!-- ====== HOW I THINK ====== -->
     <section id="thinking" class="section section-alt">
       <div class="container">
-        <div class="section-head reveal-up">
-          <span class="sec-label">02 — How I Think</span>
-          <h2 class="sec-title">The principles that shape<br /><em>every decision I make</em></h2>
-          <p class="sec-sub">These aren't buzzwords. They're the mental models I apply every day when building
-            interfaces people actually use.</p>
-        </div>
+        <div class="thinking-layout">
+          <div class="section-head thinking-sticky reveal-up">
+            <span class="sec-label">How I Think</span>
+            <h2 class="sec-title">The principles that shape <em>every decision I make</em></h2>
+            <p class="sec-sub">These aren't buzzwords. They're the mental models I apply every day when building
+              interfaces people actually use.</p>
+          </div>
 
-        <div class="principles-grid">
-          <div class="principle-card reveal-up" data-delay="0">
-            <div class="pc-num">01</div>
-            <div class="pc-icon"><i class="fas fa-eye"></i></div>
-            <h3>Clarity over visual noise</h3>
-            <p>Every element I add must earn its place. If a user has to think about what something does, I've already
-              failed. Good UI makes the obvious feel inevitable.</p>
-            <div class="pc-tag">UX Principle</div>
-          </div>
-          <div class="principle-card reveal-up" data-delay="100">
-            <div class="pc-num">02</div>
-            <div class="pc-icon"><i class="fas fa-layer-group"></i></div>
-            <h3>Systems over one-offs</h3>
-            <p>I don't build pages — I build systems. Every component I write is reusable, every token I set is
-              consistent, because the next feature should be faster to ship, not slower.</p>
-            <div class="pc-tag">Engineering Principle</div>
-          </div>
-          <div class="principle-card reveal-up" data-delay="200">
-            <div class="pc-num">03</div>
-            <div class="pc-icon"><i class="fas fa-users"></i></div>
-            <h3>UX driven by real usage</h3>
-            <p>I obsess over how real users interact — not how we imagine they will. Feedback loops, error states,
-              loading skeletons, and edge cases are features, not afterthoughts.</p>
-            <div class="pc-tag">Product Principle</div>
-          </div>
-          <div class="principle-card reveal-up" data-delay="0">
-            <div class="pc-num">04</div>
-            <div class="pc-icon"><i class="fas fa-tachometer-alt"></i></div>
-            <h3>Performance as design</h3>
-            <p>A slow interface is a broken interface. Load time, render performance, and interaction latency are design
-              constraints, not technical footnotes. Speed is part of the product.</p>
-            <div class="pc-tag">Performance Principle</div>
-          </div>
-          <div class="principle-card reveal-up" data-delay="100">
-            <div class="pc-num">05</div>
-            <div class="pc-icon"><i class="fas fa-expand-arrows-alt"></i></div>
-            <h3>Build for the next person</h3>
-            <p>Code I write today will be read by someone else tomorrow. I write for clarity, add comments that explain
-              intent, and structure features so future developers move faster, not slower.</p>
-            <div class="pc-tag">Engineering Principle</div>
-          </div>
-          <div class="principle-card reveal-up" data-delay="200">
-            <div class="pc-num">06</div>
-            <div class="pc-icon"><i class="fas fa-comments"></i></div>
-            <h3>Ship, then refine</h3>
-            <p>Working software beats perfect plans. I push a v1 that solves the real problem, gather feedback, then
-              improve. Iteration beats planning in circles. Done is better than perfect.</p>
-            <div class="pc-tag">Product Principle</div>
+          <div class="principles-grid">
+            <article class="principle-card reveal-up" data-delay="0">
+              <div class="pc-meta">
+                <span class="pc-num">01</span>
+                <span class="pc-tag">UX Principle</span>
+              </div>
+              <div class="pc-body">
+                <h3><i class="fas fa-eye pc-icon"></i> Clarity over visual noise</h3>
+                <p>Every element I add must earn its place. If a user has to think about what something does, I've already
+                  failed. Good UI makes the obvious feel inevitable.</p>
+              </div>
+            </article>
+
+            <article class="principle-card reveal-up" data-delay="80">
+              <div class="pc-meta">
+                <span class="pc-num">02</span>
+                <span class="pc-tag">Engineering Principle</span>
+              </div>
+              <div class="pc-body">
+                <h3><i class="fas fa-layer-group pc-icon"></i> Systems over one-offs</h3>
+                <p>I don't build pages — I build systems. Every component I write is reusable, every token I set is
+                  consistent, because the next feature should be faster to ship, not slower.</p>
+              </div>
+            </article>
+
+            <article class="principle-card reveal-up" data-delay="160">
+              <div class="pc-meta">
+                <span class="pc-num">03</span>
+                <span class="pc-tag">Product Principle</span>
+              </div>
+              <div class="pc-body">
+                <h3><i class="fas fa-users pc-icon"></i> UX driven by real usage</h3>
+                <p>I obsess over how real users interact — not how we imagine they will. Feedback loops, error states,
+                  loading skeletons, and edge cases are features, not afterthoughts.</p>
+              </div>
+            </article>
+
+            <article class="principle-card reveal-up" data-delay="0">
+              <div class="pc-meta">
+                <span class="pc-num">04</span>
+                <span class="pc-tag">Performance Principle</span>
+              </div>
+              <div class="pc-body">
+                <h3><i class="fas fa-tachometer-alt pc-icon"></i> Performance as design</h3>
+                <p>A slow interface is a broken interface. Load time, render performance, and interaction latency are design
+                  constraints, not technical footnotes. Speed is part of the product.</p>
+              </div>
+            </article>
+
+            <article class="principle-card reveal-up" data-delay="80">
+              <div class="pc-meta">
+                <span class="pc-num">05</span>
+                <span class="pc-tag">Engineering Principle</span>
+              </div>
+              <div class="pc-body">
+                <h3><i class="fas fa-expand-arrows-alt pc-icon"></i> Build for the next person</h3>
+                <p>Code I write today will be read by someone else tomorrow. I write for clarity, add comments that explain
+                  intent, and structure features so future developers move faster, not slower.</p>
+              </div>
+            </article>
+
+            <article class="principle-card reveal-up" data-delay="160">
+              <div class="pc-meta">
+                <span class="pc-num">06</span>
+                <span class="pc-tag">Product Principle</span>
+              </div>
+              <div class="pc-body">
+                <h3><i class="fas fa-comments pc-icon"></i> Ship, then refine</h3>
+                <p>Working software beats perfect plans. I push a v1 that solves the real problem, gather feedback, then
+                  improve. Iteration beats planning in circles. Done is better than perfect.</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -446,21 +559,26 @@
     <!-- ====== SKILLS ====== -->
     <section id="skills" class="section">
       <div class="container">
-        <div class="section-head reveal-up">
-          <span class="sec-label">03 — What I Know</span>
-          <h2 class="sec-title">A toolkit built for<br /><em>modern interfaces</em></h2>
-        </div>
+        <div class="skills-header-bar reveal-up">
+          <div class="section-head">
+            <span class="sec-label">What I Know</span>
+            <h2 class="sec-title">A toolkit built for <em>modern interfaces</em></h2>
+          </div>
 
-        <div class="skills-toggle">
-          <button id="tab-technology" class="tab active">Technological</button>
-          <button id="tab-skills" class="tab">Technical</button>
+          <div class="skills-toggle" role="tablist" aria-label="Skill Categories">
+            <button id="tab-technology" class="tab active" role="tab" aria-selected="true">Technological</button>
+            <button id="tab-skills" class="tab" role="tab" aria-selected="false">Technical</button>
+          </div>
         </div>
 
         <div id="technological-skills">
           <div class="skills-grid">
             <div class="skill-card reveal-up" data-delay="0">
-              <div class="sk-icon"><i class="fas fa-cubes"></i></div>
-              <h3>Component Architecture</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-cubes"></i></div>
+                <h3>Component Architecture</h3>
+                <span class="sk-tag">Systems</span>
+              </div>
               <p>
                 Designing scalable UI systems that reduce duplication, improve maintainability, and accelerate feature
                 delivery.
@@ -469,13 +587,15 @@
                 <div class="sk-bar" data-w="88">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Systems</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="80">
-              <div class="sk-icon"><i class="fas fa-wave-square"></i></div>
-              <h3>State & Interaction Systems</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-wave-square"></i></div>
+                <h3>State &amp; Interaction Systems</h3>
+                <span class="sk-tag">Advanced</span>
+              </div>
               <p>
                 Engineering responsive interfaces that handle complex flows, dynamic states, and real-time user feedback
                 reliably.
@@ -484,13 +604,15 @@
                 <div class="sk-bar" data-w="95">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Advanced</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="160">
-              <div class="sk-icon"><i class="fas fa-server"></i></div>
-              <h3>Production UI Engineering</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-server"></i></div>
+                <h3>Production UI Engineering</h3>
+                <span class="sk-tag">Production</span>
+              </div>
               <p>
                 Building interfaces optimized for production reliability, rendering performance, and long-session
                 usability.
@@ -499,13 +621,15 @@
                 <div class="sk-bar" data-w="85">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Production</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="240">
-              <div class="sk-icon"><i class="fas fa-arrows-rotate"></i></div>
-              <h3>Legacy System Modernization</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-arrows-rotate"></i></div>
+                <h3>Legacy System Modernization</h3>
+                <span class="sk-tag">Migration</span>
+              </div>
               <p>
                 Modernizing legacy frontend systems without disrupting production workflows or existing user behavior.
               </p>
@@ -513,13 +637,15 @@
                 <div class="sk-bar" data-w="92">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Migration</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="0">
-              <div class="sk-icon"><i class="fas fa-table"></i></div>
-              <h3>Data-Heavy Interface Design</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-table"></i></div>
+                <h3>Data-Heavy Interface Design</h3>
+                <span class="sk-tag">Scale</span>
+              </div>
               <p>
                 Designing interfaces that remain usable under dense operational workflows, analytics, and assessment
                 systems.
@@ -528,13 +654,15 @@
                 <div class="sk-bar" data-w="93">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Scale</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="80">
-              <div class="sk-icon"><i class="fas fa-mobile-screen"></i></div>
-              <h3>Cross-Device UX Engineering</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-mobile-screen"></i></div>
+                <h3>Cross-Device UX Engineering</h3>
+                <span class="sk-tag">Responsive</span>
+              </div>
               <p>
                 Creating responsive experiences that remain intuitive across desktop, mobile, and constrained
                 environments.
@@ -543,13 +671,15 @@
                 <div class="sk-bar" data-w="80">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Responsive</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="160">
-              <div class="sk-icon"><i class="fas fa-diagram-project"></i></div>
-              <h3>Product-Aware Engineering</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-diagram-project"></i></div>
+                <h3>Product-Aware Engineering</h3>
+                <span class="sk-tag">Strategy</span>
+              </div>
               <p>
                 Building interfaces by balancing user experience, business requirements, engineering constraints, and
                 delivery timelines.
@@ -558,13 +688,15 @@
                 <div class="sk-bar" data-w="82">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Strategy</span>
               </div>
             </div>
 
             <div class="skill-card reveal-up" data-delay="240">
-              <div class="sk-icon"><i class="fas fa-layer-group"></i></div>
-              <h3>Design System Thinking</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-layer-group"></i></div>
+                <h3>Design System Thinking</h3>
+                <span class="sk-tag">Architecture</span>
+              </div>
               <p>
                 Creating scalable UI patterns, reusable components, and consistent interaction systems across products.
               </p>
@@ -572,7 +704,6 @@
                 <div class="sk-bar" data-w="78">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Architecture</span>
               </div>
             </div>
           </div>
@@ -596,101 +727,117 @@
         <div id="technical-skills">
           <div class="skills-grid">
             <div class="skill-card reveal-up" data-delay="0">
-              <div class="sk-icon"><i class="fab fa-react"></i></div>
-              <h3>React.js</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fab fa-react"></i></div>
+                <h3>React.js</h3>
+                <span class="sk-tag">Advanced</span>
+              </div>
               <p>Component architecture, hooks, state management, performance optimization, and reusable design systems.
               </p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="88">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Advanced</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="80">
-              <div class="sk-icon"><i class="fab fa-html5"></i></div>
-              <h3>HTML5 / CSS3</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fab fa-html5"></i></div>
+                <h3>HTML5 / CSS3</h3>
+                <span class="sk-tag">Expert</span>
+              </div>
               <p>Semantic markup, Grid, Flexbox, custom properties, animations, and accessibility-first development.</p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="95">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Expert</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="160">
-              <div class="sk-icon"><i class="fab fa-js-square"></i></div>
-              <h3>JavaScript ES6+</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fab fa-js-square"></i></div>
+                <h3>JavaScript ES6+</h3>
+                <span class="sk-tag">Advanced</span>
+              </div>
               <p>DOM manipulation, async/await, closures, modular patterns, event-driven design, and browser APIs.</p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="85">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Advanced</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="240">
-              <div class="sk-icon"><i class="fab fa-bootstrap"></i></div>
-              <h3>Bootstrap / jQuery</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fab fa-bootstrap"></i></div>
+                <h3>Bootstrap / jQuery</h3>
+                <span class="sk-tag">Expert</span>
+              </div>
               <p>Rapid UI development, responsive grids, custom theming, plugin integration, and legacy fluency.</p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="92">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Expert</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="0">
-              <div class="sk-icon"><i class="fas fa-mobile-alt"></i></div>
-              <h3>Responsive Design</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Responsive Design</h3>
+                <span class="sk-tag">Expert</span>
+              </div>
               <p>Mobile-first thinking, fluid layouts, viewport adaptations, and cross-device visual consistency.</p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="93">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Expert</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="80">
-              <div class="sk-icon"><i class="fas fa-magic"></i></div>
-              <h3>UI/UX Thinking</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-magic"></i></div>
+                <h3>UI/UX Thinking</h3>
+                <span class="sk-tag">Proficient</span>
+              </div>
               <p>User flows, wireframing, visual hierarchy, micro-interactions, and feedback loops — without a designer.
               </p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="80">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Proficient</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="160">
-              <div class="sk-icon"><i class="fas fa-code-branch"></i></div>
-              <h3>Git & Workflow</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-code-branch"></i></div>
+                <h3>Git &amp; Workflow</h3>
+                <span class="sk-tag">Proficient</span>
+              </div>
               <p>Version control, branching strategies, PR reviews, and collaborative development in cross-functional
                 teams.</p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="82">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Proficient</span>
               </div>
             </div>
             <div class="skill-card reveal-up" data-delay="240">
-              <div class="sk-icon"><i class="fas fa-layer-group"></i></div>
-              <h3>Design Systems</h3>
+              <div class="sk-top">
+                <div class="sk-icon"><i class="fas fa-layer-group"></i></div>
+                <h3>Design Systems</h3>
+                <span class="sk-tag">Proficient</span>
+              </div>
               <p>Building consistent component libraries, token-based styling, and scalable UI patterns for large
                 products.</p>
               <div class="sk-bar-row">
                 <div class="sk-bar" data-w="78">
                   <div class="sk-fill"></div>
                 </div>
-                <span>Proficient</span>
               </div>
             </div>
           </div>
 
           <div class="tools-row reveal-up">
-            <p class="tools-label">Engineering stack & workflow tools</p>
+            <p class="tools-label">Engineering stack &amp; workflow tools</p>
 
             <div class="tools-chips">
               <span><i class="fab fa-react"></i> React.js</span>
@@ -700,7 +847,7 @@
               <span>jQuery</span>
               <span><i class="fas fa-wind"></i> Tailwind CSS</span>
               <span><i class="fas fa-fire"></i> SASS / SCSS</span>
-              <span><i class="fab fa-github"></i> Git & GitHub</span>
+              <span><i class="fab fa-github"></i> Git &amp; GitHub</span>
               <span><i class="fab fa-npm"></i> npm / Yarn</span>
               <span>REST APIs</span>
               <span>Vite</span>
@@ -712,207 +859,6 @@
           </div>
         </div>
 
-        <!-- <div class="skills-grid capabilities-grid">
-
-          
-          <div class="capability-card reveal-up" data-delay="0">
-            <div class="cap-front">
-              <div class="sk-icon"><i class="fas fa-cubes"></i></div>
-
-              <h3>Component Architecture</h3>
-
-              <p>
-                Designing scalable UI systems that reduce duplication, improve maintainability, and accelerate feature delivery.
-              </p>
-
-              <span class="hover-indicator">
-                View engineering stack →
-              </span>
-            </div>
-
-            <div class="cap-back">
-              <h4>Implementation Stack</h4>
-
-              <div class="stack-tags">
-                <span>React.js</span>
-                <span>Reusable Components</span>
-                <span>Context API</span>
-                <span>CSS Modules</span>
-                <span>Design Systems</span>
-              </div>
-
-              <small>
-                Focused on modularity, scalability, and maintainable frontend systems.
-              </small>
-            </div>
-          </div>
-
-          
-          <div class="capability-card reveal-up" data-delay="80">
-            <div class="cap-front">
-              <div class="sk-icon"><i class="fas fa-wave-square"></i></div>
-
-              <h3>State & Interaction Systems</h3>
-
-              <p>
-                Engineering responsive interfaces that handle complex flows, dynamic states, and real-time user feedback reliably.
-              </p>
-
-              <span class="hover-indicator">
-                View engineering stack →
-              </span>
-            </div>
-
-            <div class="cap-back">
-              <h4>Implementation Stack</h4>
-
-              <div class="stack-tags">
-                <span>JavaScript ES6+</span>
-                <span>DOM APIs</span>
-                <span>Event Systems</span>
-                <span>Async Logic</span>
-                <span>Browser APIs</span>
-              </div>
-
-              <small>
-                Optimized for responsiveness, reliability, and smooth interaction behavior.
-              </small>
-            </div>
-          </div>
-
-          
-          <div class="capability-card reveal-up" data-delay="160">
-            <div class="cap-front">
-              <div class="sk-icon"><i class="fas fa-server"></i></div>
-
-              <h3>Production UI Engineering</h3>
-
-              <p>
-                Building interfaces optimized for production reliability, rendering performance, and long-session usability.
-              </p>
-
-              <span class="hover-indicator">
-                View engineering stack →
-              </span>
-            </div>
-
-            <div class="cap-back">
-              <h4>Implementation Stack</h4>
-
-              <div class="stack-tags">
-                <span>Performance Optimization</span>
-                <span>Responsive Design</span>
-                <span>Accessibility</span>
-                <span>Cross-Browser Support</span>
-                <span>DevTools</span>
-              </div>
-
-              <small>
-                Built with production reliability, rendering efficiency, and usability in mind.
-              </small>
-            </div>
-          </div>
-
-          
-          <div class="capability-card reveal-up" data-delay="240">
-            <div class="cap-front">
-              <div class="sk-icon"><i class="fas fa-arrows-rotate"></i></div>
-
-              <h3>Legacy System Modernization</h3>
-
-              <p>
-                Modernizing legacy frontend systems without disrupting production workflows or existing user behavior.
-              </p>
-
-              <span class="hover-indicator">
-                View engineering stack →
-              </span>
-            </div>
-
-            <div class="cap-back">
-              <h4>Implementation Stack</h4>
-
-              <div class="stack-tags">
-                <span>jQuery</span>
-                <span>Bootstrap</span>
-                <span>React Migration</span>
-                <span>Code Refactoring</span>
-                <span>UI Stabilization</span>
-              </div>
-
-              <small>
-                Focused on progressive modernization and reducing technical debt.
-              </small>
-            </div>
-          </div>
-
-          
-          <div class="capability-card reveal-up" data-delay="0">
-            <div class="cap-front">
-              <div class="sk-icon"><i class="fas fa-table"></i></div>
-
-              <h3>Data-Heavy Interface Design</h3>
-
-              <p>
-                Designing high-information interfaces for analytics, assessments, dashboards, and operational workflows at scale.
-              </p>
-
-              <span class="hover-indicator">
-                View engineering stack →
-              </span>
-            </div>
-
-            <div class="cap-back">
-              <h4>Implementation Stack</h4>
-
-              <div class="stack-tags">
-                <span>Data Tables</span>
-                <span>Charts</span>
-                <span>Filtering Systems</span>
-                <span>Assessment Workflows</span>
-                <span>Analytics UI</span>
-              </div>
-
-              <small>
-                Optimized for clarity, scanning speed, and high-information density.
-              </small>
-            </div>
-          </div>
-
-          
-          <div class="capability-card reveal-up" data-delay="80">
-            <div class="cap-front">
-              <div class="sk-icon"><i class="fas fa-mobile-screen"></i></div>
-
-              <h3>Cross-Device UX Engineering</h3>
-
-              <p>
-                Creating responsive experiences that remain intuitive across desktop, mobile, and constrained environments.
-              </p>
-
-              <span class="hover-indicator">
-                View engineering stack →
-              </span>
-            </div>
-
-            <div class="cap-back">
-              <h4>Implementation Stack</h4>
-
-              <div class="stack-tags">
-                <span>Responsive Systems</span>
-                <span>Fluid Layouts</span>
-                <span>Breakpoint Logic</span>
-                <span>Viewport Optimization</span>
-                <span>Mobile UX</span>
-              </div>
-
-              <small>
-                Built to maintain usability and consistency across all screen sizes.
-              </small>
-            </div>
-          </div>
-
-        </div> -->
       </div>
     </section>
 
@@ -920,27 +866,28 @@
     <section id="experience" class="section section-alt">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">04 — Where I've Worked</span>
-          <h2 class="sec-title">4+ years building<br /><em>real products, real impact</em></h2>
+          <span class="sec-label">Where I've Worked</span>
+          <h2 class="sec-title">4+ years building <em>real products, real impact</em></h2>
         </div>
 
         <div class="timeline">
-          <div class="tl-item reveal-left">
-            <div class="tl-dot"></div>
+          <!-- Primary Substantial Experience: Select10X -->
+          <div class="tl-item tl-primary reveal-up">
             <div class="tl-card">
               <div class="tl-head">
                 <div>
-                  <h3 class="tl-role">Senior UI Developer</h3>
                   <div class="tl-company">
                     <span class="co-name">Select10X</span>
-                    <span class="co-tag">Full-time</span>
+                    <span class="co-tag">Full-time · Primary Frontend Owner</span>
                   </div>
+                  <h3 class="tl-role">Senior UI Developer</h3>
                 </div>
                 <div class="tl-meta">
                   <span><i class="fas fa-calendar-alt"></i> Jan 2022 – Present</span>
                   <span><i class="fas fa-map-marker-alt"></i> Mumbai, India</span>
                 </div>
               </div>
+
               <p class="tl-intro">Select10X is an AI-powered hiring and assessment platform. I joined as the
                 <strong>sole frontend developer</strong> and grew into the primary owner of the entire UI — from
                 architecture to delivery.
@@ -979,6 +926,7 @@
                       teams</strong> to ship features end-to-end, translating requirement docs into working UI on tight
                     timelines.</span></li>
               </ul>
+
               <div class="tl-stack">
                 <span>React</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>jQuery</span><span>REST
                   APIs</span>
@@ -986,16 +934,16 @@
             </div>
           </div>
 
-          <div class="tl-item reveal-right">
-            <div class="tl-dot"></div>
+          <!-- Secondary Experience: Freelance -->
+          <div class="tl-item tl-secondary reveal-up">
             <div class="tl-card">
               <div class="tl-head">
                 <div>
-                  <h3 class="tl-role">Freelance UI Developer</h3>
                   <div class="tl-company">
                     <span class="co-name">Independent Projects</span>
                     <span class="co-tag co-tag-alt">Freelance</span>
                   </div>
+                  <h3 class="tl-role">Freelance UI Developer</h3>
                 </div>
                 <div class="tl-meta">
                   <span><i class="fas fa-calendar-alt"></i> 2021 - Present</span>
@@ -1026,29 +974,33 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">05 — Selected Work</span>
-          <h2 class="sec-title">Case studies from<br /><em>real production systems</em></h2>
+          <span class="sec-label">Selected Work</span>
+          <h2 class="sec-title">Case studies from <em>real production systems</em></h2>
           <p class="sec-sub">Not portfolios pieces — real modules shipped to real users. Each one documents the problem,
             the decisions, and the measurable outcome.</p>
         </div>
 
         <!-- Case Study 1: Candidate Assessment Player -->
         <article class="cs-card reveal-up" data-cs="0">
-          <div class="cs-card-inner">
-            <div class="cs-left">
+          <div class="cs-card-header">
+            <div class="cs-header-left">
               <div class="cs-eyebrow"><i class="fas fa-star"></i> Featured Case Study</div>
               <h3 class="cs-title">Candidate Assessment Player</h3>
+            </div>
+            <div class="cs-meta-row">
+              <span class="cs-meta-item"><i class="fas fa-calendar-alt"></i> 2022</span>
+              <span class="cs-meta-item"><i class="fas fa-building"></i> Select10X</span>
+              <span class="cs-meta-item cs-role-badge">Sole Frontend Dev</span>
+            </div>
+          </div>
+
+          <div class="cs-card-inner">
+            <div class="cs-left">
               <p class="cs-summary">Most assessment platforms are rigid, slow, and frustrating for real hiring
                 workflows.
                 I rebuilt the experience from scratch to make it fast, flexible, and scalable.</p>
               <p class="cs-summary">A timed, multi-format online exam engine — the core product of Select10X, built from
                 scratch with zero design support.</p>
-
-              <div class="cs-meta-row">
-                <span class="cs-meta-item"><i class="fas fa-calendar-alt"></i> 2022</span>
-                <span class="cs-meta-item"><i class="fas fa-building"></i> Select10X</span>
-                <span class="cs-meta-item cs-role-badge">Sole Frontend Dev</span>
-              </div>
 
               <div class="cs-detail-blocks">
                 <div class="cs-block cs-prob">
@@ -1082,7 +1034,7 @@
               </div>
 
               <div class="cs-impact">
-                <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+                <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
                 <div class="cs-impact-row">
                   <div class="cs-metric">
                     <span class="cm-num">10k+</span>
@@ -1099,32 +1051,38 @@
                 </div>
               </div>
 
-              <div class="cs-stack-row">
-                <span>React.js</span><span>CSS3</span><span>REST APIs</span><span>JavaScript</span><span>LocalStorage
-                  API</span>
-              </div>
+              <div class="cs-footer-bar">
+                <div class="cs-stack-row">
+                  <span>React.js</span><span>CSS3</span><span>REST APIs</span><span>JavaScript</span><span>LocalStorage
+                    API</span>
+                </div>
 
-              <button class="btn btn-outline btn-sm cs-expand-btn" data-target="cs-modal-0">
-                <i class="fas fa-expand-alt"></i> Full Case Study
-              </button>
+                <button type="button" class="btn btn-outline btn-sm cs-expand-btn" data-target="cs-modal-0">
+                  <i class="fas fa-expand-alt"></i> Full Case Study
+                </button>
+              </div>
             </div>
 
             <div class="cs-right">
-              <div class="cs-mockup">
-                <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="cs-mockup" id="mockup-assessment">
+                <div class="mock-bar">
+                  <div class="mock-bar-dots"><span></span><span></span><span></span></div>
+                  <span class="mock-bar-title">Select10X · Interactive Assessment Preview</span>
+                </div>
                 <div class="mock-body">
                   <div class="mock-topbar">
                     <span class="mock-brand">Select10X</span>
+                    <span class="mock-save-state" id="mock-save-badge"><i class="fas fa-check"></i> Saved locally</span>
                     <span class="mock-timer">⏱ 45:32</span>
                   </div>
                   <div class="mock-q-area">
                     <div class="mock-qnum">Question 7 of 20</div>
                     <div class="mock-qtext">Which lifecycle method is called after the component is mounted?</div>
-                    <div class="mock-opts">
-                      <div class="mock-opt selected">componentDidMount()</div>
-                      <div class="mock-opt">componentWillMount()</div>
-                      <div class="mock-opt">useEffect()</div>
-                      <div class="mock-opt">render()</div>
+                    <div class="mock-opts" role="radiogroup" aria-label="Sample MCQ Options">
+                      <div class="mock-opt selected" tabindex="0" role="radio" aria-checked="true">componentDidMount()</div>
+                      <div class="mock-opt" tabindex="0" role="radio" aria-checked="false">componentWillMount()</div>
+                      <div class="mock-opt" tabindex="0" role="radio" aria-checked="false">useEffect()</div>
+                      <div class="mock-opt" tabindex="0" role="radio" aria-checked="false">render()</div>
                     </div>
                   </div>
                   <div class="mock-nav">
@@ -1143,29 +1101,35 @@
               <div class="cs-side-stats">
                 <div class="css-stat">
                   <div class="css-bar-wrap">
-                    <div class="css-bar-label">Performance Score</div>
+                    <div class="css-bar-head">
+                      <span class="css-bar-label">Performance Score</span>
+                      <span class="css-bar-val">91/100</span>
+                    </div>
                     <div class="css-bar-track">
                       <div class="css-bar-fill" style="width:91%"></div>
                     </div>
-                    <div class="css-bar-val">91/100</div>
                   </div>
                 </div>
                 <div class="css-stat">
                   <div class="css-bar-wrap">
-                    <div class="css-bar-label">Accessibility</div>
+                    <div class="css-bar-head">
+                      <span class="css-bar-label">Accessibility</span>
+                      <span class="css-bar-val">88/100</span>
+                    </div>
                     <div class="css-bar-track">
                       <div class="css-bar-fill css-fill-cyan" style="width:88%"></div>
                     </div>
-                    <div class="css-bar-val">88/100</div>
                   </div>
                 </div>
                 <div class="css-stat">
                   <div class="css-bar-wrap">
-                    <div class="css-bar-label">Best Practices</div>
+                    <div class="css-bar-head">
+                      <span class="css-bar-label">Best Practices</span>
+                      <span class="css-bar-val">95/100</span>
+                    </div>
                     <div class="css-bar-track">
                       <div class="css-bar-fill css-fill-pink" style="width:95%"></div>
                     </div>
-                    <div class="css-bar-val">95/100</div>
                   </div>
                 </div>
               </div>
@@ -1175,18 +1139,22 @@
 
         <!-- Case Study 2: Question Bank Module -->
         <article class="cs-card cs-card-alt reveal-up" data-cs="1">
+          <div class="cs-card-header">
+            <div class="cs-header-left">
+              <div class="cs-eyebrow"><i class="fas fa-database"></i> Admin Tooling</div>
+              <h3 class="cs-title">Question Bank &amp; Assessment Manager</h3>
+            </div>
+            <div class="cs-meta-row">
+              <span class="cs-meta-item"><i class="fas fa-calendar-alt"></i> 2022–2023</span>
+              <span class="cs-meta-item"><i class="fas fa-building"></i> Select10X</span>
+              <span class="cs-meta-item cs-role-badge">Frontend Lead</span>
+            </div>
+          </div>
+
           <div class="cs-card-inner">
             <div class="cs-left">
-              <div class="cs-eyebrow"><i class="fas fa-database"></i> Admin Tooling</div>
-              <h3 class="cs-title">Question Bank & Assessment Manager</h3>
               <p class="cs-summary">A full-featured content management system enabling HR teams to build, tag, and
                 manage thousands of assessment questions at scale.</p>
-
-              <div class="cs-meta-row">
-                <span class="cs-meta-item"><i class="fas fa-calendar-alt"></i> 2022–2023</span>
-                <span class="cs-meta-item"><i class="fas fa-building"></i> Select10X</span>
-                <span class="cs-meta-item cs-role-badge">Frontend Lead</span>
-              </div>
 
               <div class="cs-detail-blocks">
                 <div class="cs-block cs-prob">
@@ -1209,7 +1177,7 @@
               </div>
 
               <div class="cs-impact">
-                <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+                <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
                 <div class="cs-impact-row">
                   <div class="cs-metric">
                     <span class="cm-num">5k+</span>
@@ -1226,51 +1194,59 @@
                 </div>
               </div>
 
-              <div class="cs-stack-row">
-                <span>React</span><span>Bootstrap</span><span>REST API</span><span>Pagination</span><span>CSV
-                  Import</span>
-              </div>
+              <div class="cs-footer-bar">
+                <div class="cs-stack-row">
+                  <span>React</span><span>Bootstrap</span><span>REST API</span><span>Pagination</span><span>CSV
+                    Import</span>
+                </div>
 
-              <button class="btn btn-outline btn-sm cs-expand-btn" data-target="cs-modal-1">
-                <i class="fas fa-expand-alt"></i> Full Case Study
-              </button>
+                <button type="button" class="btn btn-outline btn-sm cs-expand-btn" data-target="cs-modal-1">
+                  <i class="fas fa-expand-alt"></i> Full Case Study
+                </button>
+              </div>
             </div>
 
             <div class="cs-right">
               <!-- Admin mockup -->
-              <div class="cs-mockup">
-                <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="cs-mockup" id="mockup-qbank">
+                <div class="mock-bar">
+                  <div class="mock-bar-dots"><span></span><span></span><span></span></div>
+                  <span class="mock-bar-title">Faceted Question CMS · Click Filter Chips</span>
+                </div>
                 <div class="mock-body">
                   <div class="mock-topbar">
                     <span class="mock-brand">Question Bank</span>
-                    <span class="mock-timer"
-                      style="background:rgba(108,99,255,0.12);border-color:rgba(108,99,255,0.3);color:var(--purple)">5,241
-                      questions</span>
+                    <span class="mock-timer" id="qbank-count-pill">5,241 questions</span>
                   </div>
-                  <div class="mock-filters">
-                    <div class="mock-filter-chip active">All Skills</div>
-                    <div class="mock-filter-chip">React</div>
-                    <div class="mock-filter-chip">CSS</div>
-                    <div class="mock-filter-chip">JavaScript</div>
+                  <div class="mock-filters" id="qbank-mock-filters">
+                    <div class="mock-filter-chip active" data-skill="all">All Skills</div>
+                    <div class="mock-filter-chip" data-skill="React">React</div>
+                    <div class="mock-filter-chip" data-skill="CSS">CSS</div>
+                    <div class="mock-filter-chip" data-skill="JavaScript">JavaScript</div>
                   </div>
                   <div class="mock-table">
                     <div class="mock-trow mock-thead">
                       <span>Question</span><span>Difficulty</span><span>Type</span>
                     </div>
-                    <div class="mock-trow">
+                    <div class="mock-trow" data-skill="React">
                       <span>What is the virtual DOM?</span>
                       <span class="diff-easy">Easy</span>
                       <span>MCQ</span>
                     </div>
-                    <div class="mock-trow mock-trow-selected">
+                    <div class="mock-trow mock-trow-selected" data-skill="React">
                       <span>Explain useEffect cleanup</span>
                       <span class="diff-med">Medium</span>
                       <span>Subjective</span>
                     </div>
-                    <div class="mock-trow">
+                    <div class="mock-trow" data-skill="JavaScript">
                       <span>Implement debounce in JS</span>
                       <span class="diff-hard">Hard</span>
                       <span>Coding</span>
+                    </div>
+                    <div class="mock-trow" data-skill="CSS">
+                      <span>Grid vs Flexbox layout model</span>
+                      <span class="diff-easy">Easy</span>
+                      <span>MCQ</span>
                     </div>
                   </div>
                 </div>
@@ -1281,18 +1257,22 @@
 
         <!-- Case Study 3: HR Analytics Dashboard -->
         <article class="cs-card reveal-up" data-cs="2">
-          <div class="cs-card-inner">
-            <div class="cs-left">
+          <div class="cs-card-header">
+            <div class="cs-header-left">
               <div class="cs-eyebrow"><i class="fas fa-chart-bar"></i> Data Visualization</div>
               <h3 class="cs-title">HR Analytics Dashboard</h3>
+            </div>
+            <div class="cs-meta-row">
+              <span class="cs-meta-item"><i class="fas fa-calendar-alt"></i> 2023</span>
+              <span class="cs-meta-item"><i class="fas fa-building"></i> Select10X</span>
+              <span class="cs-meta-item cs-role-badge">Frontend Lead</span>
+            </div>
+          </div>
+
+          <div class="cs-card-inner">
+            <div class="cs-left">
               <p class="cs-summary">A real-time data dashboard giving recruiters visibility into assessment completion,
                 candidate performance, and hiring pipeline health.</p>
-
-              <div class="cs-meta-row">
-                <span class="cs-meta-item"><i class="fas fa-calendar-alt"></i> 2023</span>
-                <span class="cs-meta-item"><i class="fas fa-building"></i> Select10X</span>
-                <span class="cs-meta-item cs-role-badge">Frontend Lead</span>
-              </div>
 
               <div class="cs-detail-blocks">
                 <div class="cs-block cs-prob">
@@ -1310,7 +1290,7 @@
               </div>
 
               <div class="cs-impact">
-                <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+                <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
                 <div class="cs-impact-row">
                   <div class="cs-metric">
                     <span class="cm-num">8+</span>
@@ -1327,50 +1307,53 @@
                 </div>
               </div>
 
-              <div class="cs-stack-row">
-                <span>React</span><span>Chart.js</span><span>CSS3</span><span>REST API</span><span>CSV Export</span>
-              </div>
+              <div class="cs-footer-bar">
+                <div class="cs-stack-row">
+                  <span>React</span><span>Chart.js</span><span>CSS3</span><span>REST API</span><span>CSV Export</span>
+                </div>
 
-              <button class="btn btn-outline btn-sm cs-expand-btn" data-target="cs-modal-2">
-                <i class="fas fa-expand-alt"></i> Full Case Study
-              </button>
+                <button type="button" class="btn btn-outline btn-sm cs-expand-btn" data-target="cs-modal-2">
+                  <i class="fas fa-expand-alt"></i> Full Case Study
+                </button>
+              </div>
             </div>
 
             <div class="cs-right">
               <!-- Dashboard mockup -->
               <div class="cs-mockup">
-                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-bar">
+                  <div class="mock-bar-dots"><span></span><span></span><span></span></div>
+                  <span class="mock-bar-title">Recruiter Intelligence · Live Telemetry</span>
+                </div>
                 <div class="mock-body">
                   <div class="mock-topbar">
                     <span class="mock-brand">Analytics</span>
-                    <span class="mock-timer"
-                      style="background:rgba(0,212,255,0.08);border-color:rgba(0,212,255,0.22);color:var(--cyan)">This
-                      Month</span>
+                    <span class="mock-timer">This Month</span>
                   </div>
                   <div class="mock-stats-row">
                     <div class="mock-stat-mini">
-                      <div class="msm-val" style="color:var(--purple)">847</div>
+                      <div class="msm-val">847</div>
                       <div class="msm-lbl">Assessments</div>
                     </div>
                     <div class="mock-stat-mini">
-                      <div class="msm-val" style="color:var(--cyan)">68%</div>
+                      <div class="msm-val msm-emerald">68%</div>
                       <div class="msm-lbl">Pass Rate</div>
                     </div>
                     <div class="mock-stat-mini">
-                      <div class="msm-val" style="color:var(--pink)">24m</div>
+                      <div class="msm-val msm-amber">24m</div>
                       <div class="msm-lbl">Avg Time</div>
                     </div>
                   </div>
                   <!-- Mini bar chart visual -->
                   <div class="mock-chart-area">
                     <div class="mock-chart-bars">
-                      <div class="mcb" style="height:40%"></div>
-                      <div class="mcb" style="height:65%"></div>
-                      <div class="mcb" style="height:55%"></div>
-                      <div class="mcb" style="height:80%"></div>
-                      <div class="mcb" style="height:70%"></div>
-                      <div class="mcb" style="height:90%"></div>
-                      <div class="mcb" style="height:75%"></div>
+                      <div class="mcb" style="height:40%" title="Mon: 40%"></div>
+                      <div class="mcb" style="height:65%" title="Tue: 65%"></div>
+                      <div class="mcb" style="height:55%" title="Wed: 55%"></div>
+                      <div class="mcb" style="height:80%" title="Thu: 80%"></div>
+                      <div class="mcb" style="height:70%" title="Fri: 70%"></div>
+                      <div class="mcb" style="height:90%" title="Sat: 90%"></div>
+                      <div class="mcb" style="height:75%" title="Sun: 75%"></div>
                     </div>
                   </div>
                 </div>
@@ -1386,8 +1369,8 @@
     <section id="demo" class="section section-alt">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">06 — Live UI Components</span>
-          <h2 class="sec-title">Engineering the <br> <em>interaction layer</em></h2>
+          <span class="sec-label">Live UI Components</span>
+          <h2 class="sec-title">Engineering the <em>interaction layer</em></h2>
           <p class="sec-sub">These are live, interactive components — no screenshots, no video. Click, drag, sort. See
             how I build.</p>
         </div>
@@ -1401,8 +1384,8 @@
               <div class="dw-header">
                 <span class="dw-title">Hiring Pipeline</span>
                 <div class="dw-tabs">
-                  <button class="dw-tab active" data-period="week">Week</button>
-                  <button class="dw-tab" data-period="month">Month</button>
+                  <button type="button" class="dw-tab active" data-period="week">Week</button>
+                  <button type="button" class="dw-tab" data-period="month">Month</button>
                 </div>
               </div>
               <div class="dw-metrics">
@@ -1449,7 +1432,7 @@
             <div class="demo-area" id="demo-slider">
               <div class="sl-title">Rate your React knowledge</div>
               <div class="sl-track-wrap">
-                <input type="range" min="0" max="100" value="72" class="sl-range" id="skill-slider" />
+                <input type="range" min="0" max="100" value="72" class="sl-range" id="skill-slider" aria-label="Rate your React knowledge" />
                 <div class="sl-track-bg"></div>
               </div>
               <div class="sl-output">
@@ -1476,7 +1459,7 @@
             <div class="demo-label"><i class="fas fa-table"></i> Sortable Data Table</div>
             <div class="demo-area" id="demo-table">
               <div class="dt-search-row">
-                <input type="text" class="dt-search" id="dt-search" placeholder="Search candidates..." />
+                <input type="text" class="dt-search" id="dt-search" placeholder="Search candidates..." aria-label="Search candidates" />
                 <span class="dt-count" id="dt-count">5 of 5</span>
               </div>
               <table class="dt-table">
@@ -1503,7 +1486,7 @@
               <!-- Like button -->
               <div class="micro-row">
                 <span class="micro-label">Reaction button</span>
-                <button class="micro-like" id="micro-like">
+                <button type="button" class="micro-like" id="micro-like">
                   <i class="fas fa-heart"></i>
                   <span class="like-count" id="like-count">24</span>
                 </button>
@@ -1513,7 +1496,7 @@
                 <span class="micro-label">Copy to clipboard</span>
                 <div class="micro-copy-wrap">
                   <code class="micro-code">npm install vivek-ui</code>
-                  <button class="micro-copy" id="micro-copy" aria-label="Copy">
+                  <button type="button" class="micro-copy" id="micro-copy" aria-label="Copy">
                     <i class="fas fa-copy" id="micro-copy-icon"></i>
                   </button>
                 </div>
@@ -1521,7 +1504,7 @@
               <!-- Progress button -->
               <div class="micro-row">
                 <span class="micro-label">Progress button</span>
-                <button class="micro-progress-btn" id="micro-progress">
+                <button type="button" class="micro-progress-btn" id="micro-progress">
                   <span class="mpb-text">Deploy UI</span>
                   <span class="mpb-bar"></span>
                 </button>
@@ -1529,18 +1512,18 @@
               <!-- Toggle switch -->
               <div class="micro-row">
                 <span class="micro-label">Dark mode toggle</span>
-                <label class="micro-toggle">
-                  <input type="checkbox" id="micro-toggle-input" checked />
+                <label class="micro-toggle" aria-label="Toggle site dark mode">
+                  <input type="checkbox" id="micro-toggle-input" />
                   <span class="toggle-track">
                     <span class="toggle-thumb">
-                      <i class="fas fa-moon toggle-icon-off"></i>
-                      <i class="fas fa-sun toggle-icon-on"></i>
+                      <i class="fas fa-sun toggle-icon-off"></i>
+                      <i class="fas fa-moon toggle-icon-on"></i>
                     </span>
                   </span>
                 </label>
               </div>
             </div>
-            <div class="demo-caption">Click each element to see the interaction</div>
+            <div class="demo-caption">Click each element to see the interaction (Dark mode toggle switches the whole page!)</div>
           </div>
 
         </div>
@@ -1551,8 +1534,8 @@
     <section id="building" class="section">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">07 — Currently Building</span>
-          <h2 class="sec-title">An AI product I'm<br /><em>shipping in public</em></h2>
+          <span class="sec-label">Currently Building</span>
+          <h2 class="sec-title">An AI product I'm <em>shipping in public</em></h2>
         </div>
 
         <div class="building-card reveal-up">
@@ -1611,7 +1594,7 @@
           </div>
 
           <div class="building-right">
-            <div class="building-mockup">
+            <div class="building-mockup" id="recast-mockup">
               <div class="bm-header">
                 <div class="bm-logo"><i class="fas fa-bolt"></i> RecastAI</div>
                 <span class="bm-badge">Beta</span>
@@ -1624,22 +1607,22 @@
                 </div>
               </div>
               <div class="bm-formats">
-                <div class="bm-format-label">Output formats</div>
-                <div class="bm-format-chips">
-                  <span class="bm-chip active"><i class="fab fa-twitter"></i> Thread</span>
-                  <span class="bm-chip active"><i class="fab fa-linkedin"></i> Post</span>
-                  <span class="bm-chip active"><i class="fas fa-envelope"></i> Email</span>
-                  <span class="bm-chip"><i class="fas fa-image"></i> Carousel</span>
-                  <span class="bm-chip"><i class="fas fa-video"></i> Script</span>
+                <div class="bm-format-label">Output formats (Click to preview)</div>
+                <div class="bm-format-chips" id="recast-format-chips">
+                  <span class="bm-chip active" data-format="Twitter Thread" data-icon="fab fa-twitter"><i class="fab fa-twitter"></i> Thread</span>
+                  <span class="bm-chip" data-format="LinkedIn Post" data-icon="fab fa-linkedin"><i class="fab fa-linkedin"></i> Post</span>
+                  <span class="bm-chip" data-format="Email Newsletter" data-icon="fas fa-envelope"><i class="fas fa-envelope"></i> Email</span>
+                  <span class="bm-chip" data-format="Instagram Carousel" data-icon="fas fa-image"><i class="fas fa-image"></i> Carousel</span>
+                  <span class="bm-chip" data-format="Short-Form Script" data-icon="fas fa-video"><i class="fas fa-video"></i> Script</span>
                 </div>
               </div>
-              <button class="bm-generate">
-                <i class="fas fa-bolt"></i> Generate Content
+              <button type="button" class="bm-generate" id="recast-gen-btn">
+                <i class="fas fa-bolt"></i> <span id="recast-gen-text">Generate Content</span>
                 <span class="bm-gen-shimmer"></span>
               </button>
               <div class="bm-output">
-                <div class="bm-out-label"><i class="fab fa-twitter"></i> Twitter Thread</div>
-                <div class="bm-out-lines">
+                <div class="bm-out-label" id="recast-out-label"><i class="fab fa-twitter"></i> Twitter Thread</div>
+                <div class="bm-out-lines" id="recast-out-lines">
                   <div class="bm-line" style="width:90%"></div>
                   <div class="bm-line" style="width:75%"></div>
                   <div class="bm-line" style="width:85%"></div>
@@ -1652,11 +1635,11 @@
       </div>
     </section>
 
-    <!-- ====== EDUCATION ====== -->
+    <!-- ====== EDUCATION & WHY HIRE ME ====== -->
     <section id="education" class="section section-alt">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">08 — Background</span>
+          <span class="sec-label">Background</span>
           <h2 class="sec-title">Foundation &amp; <em>continuous learning</em></h2>
         </div>
         <div class="edu-grid">
@@ -1686,8 +1669,8 @@
     <section id="value" class="section">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">09 — Why Hire Me</span>
-          <h2 class="sec-title">What makes me<br /><em>different</em></h2>
+          <span class="sec-label">Why Hire Me</span>
+          <h2 class="sec-title">What makes me <em>different</em></h2>
         </div>
         <div class="value-grid">
           <div class="val-card reveal-up" data-delay="0">
@@ -1726,9 +1709,8 @@
     <section id="contact" class="section section-alt">
       <div class="container">
         <div class="section-head reveal-up">
-          <span class="sec-label">10 — Get In Touch</span>
-          <h2 class="sec-title">Building systems that need both <br> <em>UX and engineering depth?</em> <br> Let’s talk.
-          </h2>
+          <span class="sec-label">Get In Touch</span>
+          <h2 class="sec-title">Building systems that need both <em>UX and engineering depth?</em> Let’s talk.</h2>
           <p class="sec-sub">Open to full-time roles, product-focused teams, and ambitious systems that need both UX
             clarity and engineering depth.</p>
         </div>
@@ -1764,8 +1746,6 @@
                 aria-label="GitHub"><i class="fab fa-github"></i></a>
               <a href="https://www.linkedin.com/in/vivek-kumar-197564bb/" target="_blank" rel="noopener"
                 class="soc-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-              <!-- <a href="https://twitter.com/" target="_blank" rel="noopener" class="soc-link" aria-label="Twitter"><i
-                  class="fab fa-twitter"></i></a> -->
             </div>
           </div>
 
@@ -1800,7 +1780,7 @@
             </button>
           </form>
         </div>
-        <p class="sec-sub reveal-up" style="margin: 40px auto 0; max-width: 760px; text-align: center;">Currently
+        <p class="contact-closing-note reveal-up">Currently
           building AI-powered systems while exploring the intersection of UX, scale, and human behavior.</p>
       </div>
     </section>
@@ -1814,7 +1794,7 @@
         <div class="footer-logo"><span class="logo-bracket">&lt;</span>VK<span class="logo-bracket">/&gt;</span></div>
         <p class="footer-copy">Designed, engineered, and continuously refined by <strong>Vivek K</strong> — <span
             id="footer-year">2025</span></p>
-        <nav class="footer-nav">
+        <nav class="footer-nav" aria-label="Footer Navigation">
           <a href="#hero">Top</a>
           <a href="#about">About</a>
           <a href="#projects">Work</a>
@@ -1828,7 +1808,7 @@
   <!-- CASE STUDY MODALS -->
   <div class="cs-modal-overlay" id="cs-modal-overlay">
     <div class="cs-modal" id="cs-modal-0" role="dialog" aria-modal="true" aria-label="Assessment Player Case Study">
-      <button class="cs-modal-close" data-close><i class="fas fa-times"></i></button>
+      <button type="button" class="cs-modal-close" data-close aria-label="Close modal"><i class="fas fa-times"></i></button>
       <div class="cs-modal-inner">
         <span class="cs-modal-label">Full Case Study</span>
         <h2>Candidate Assessment Player</h2>
@@ -1875,7 +1855,7 @@
           </ul>
         </div>
         <div class="cs-modal-section">
-          <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+          <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
           <div class="cs-impact-row">
             <div class="cs-metric"><span class="cm-num">10k+</span><span class="cm-label">Assessments completed</span>
             </div>
@@ -1895,10 +1875,10 @@
     </div>
 
     <div class="cs-modal" id="cs-modal-1" role="dialog" aria-modal="true" aria-label="Question Bank Case Study">
-      <button class="cs-modal-close" data-close><i class="fas fa-times"></i></button>
+      <button type="button" class="cs-modal-close" data-close aria-label="Close modal"><i class="fas fa-times"></i></button>
       <div class="cs-modal-inner">
         <span class="cs-modal-label">Full Case Study</span>
-        <h2>Question Bank & Assessment Manager</h2>
+        <h2>Question Bank &amp; Assessment Manager</h2>
         <p class="cs-modal-sub">A scalable admin CMS for managing 5,000+ test questions with real-time filtering and
           bulk operations.</p>
         <div class="cs-modal-section">
@@ -1915,7 +1895,7 @@
           </p>
         </div>
         <div class="cs-modal-section">
-          <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+          <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
           <div class="cs-impact-row">
             <div class="cs-metric"><span class="cm-num">5k+</span><span class="cm-label">Questions managed</span></div>
             <div class="cs-metric"><span class="cm-num">~70%</span><span class="cm-label">Faster assessment
@@ -1932,7 +1912,7 @@
     </div>
 
     <div class="cs-modal" id="cs-modal-2" role="dialog" aria-modal="true" aria-label="Analytics Dashboard Case Study">
-      <button class="cs-modal-close" data-close><i class="fas fa-times"></i></button>
+      <button type="button" class="cs-modal-close" data-close aria-label="Close modal"><i class="fas fa-times"></i></button>
       <div class="cs-modal-inner">
         <span class="cs-modal-label">Full Case Study</span>
         <h2>HR Analytics Dashboard</h2>
@@ -1951,7 +1931,7 @@
             Excel-based reporting workflows.</p>
         </div>
         <div class="cs-modal-section">
-          <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+          <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
           <div class="cs-impact-row">
             <div class="cs-metric"><span class="cm-num">8+</span><span class="cm-label">Chart types built</span></div>
             <div class="cs-metric"><span class="cm-num">~45%</span><span class="cm-label">Faster hiring decisions</span>
@@ -1964,11 +1944,12 @@
         </div>
       </div>
     </div>
+
     <div class="cs-modal" id="cs-modal-3" role="dialog" aria-modal="true" aria-label="JoinCove Build Story">
-      <button class="cs-modal-close" data-close><i class="fas fa-times"></i></button>
+      <button type="button" class="cs-modal-close" data-close aria-label="Close modal"><i class="fas fa-times"></i></button>
       <div class="cs-modal-inner">
         <span class="cs-modal-label">Product Build Story</span>
-        <h3 class="cs-modal-title">Engineering JoinCove</h3>
+        <h2 class="cs-modal-title">Engineering JoinCove</h2>
         <p class="cs-modal-sub">A zero-knowledge, end-to-end encrypted communication platform engineered from scratch for ultimate privacy.</p>
         <div class="cs-modal-section">
           <h4><i class="fas fa-crosshairs"></i> The Objective</h4>
@@ -1993,7 +1974,7 @@
           </ul>
         </div>
         <div class="cs-modal-section">
-          <h4><i class="fas fa-chart-line"></i> Outcome & Impact</h4>
+          <h4><i class="fas fa-chart-line"></i> Outcome &amp; Impact</h4>
           <div class="cs-impact-row">
             <div class="cs-metric"><span class="cm-num">Zero</span><span class="cm-label">Bytes of data stored</span></div>
             <div class="cs-metric"><span class="cm-num">&lt;50ms</span><span class="cm-label">Signaling latency</span></div>

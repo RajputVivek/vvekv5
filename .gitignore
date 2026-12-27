@@ -1,1 +1,5 @@
-functions/node_modules\nnode_modules\n.firebase\n.DS_Store
+node_modules/
+functions/node_modules/
+.firebase/
+.DS_Store
+.claude/
