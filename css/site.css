@@ -96,9 +96,9 @@ main:focus { outline: none; }
 }
 .top nav a:hover, .name:hover { text-decoration: underline; }
 
-.pitch { grid-area: pitch; padding: 2.5rem var(--gutter) 3rem; }
+.pitch { grid-area: pitch; padding: 2.25rem var(--gutter) 2.5rem; }
 h1 {
-  font-size: clamp(2.75rem, 1.9rem + 3.6vw, 4.75rem);
+  font-size: min(8.9vw, 4.75rem); /* always the same three lines */
   font-weight: 780;
   font-stretch: 106%;
   line-height: 0.98;
@@ -146,6 +146,8 @@ h1 span { display: block; }
 .js .call { display: none; margin-top: 0; }
 .js .call.now { display: flex; flex-direction: column; flex: 1; }
 .js .call-list { display: flex; flex-direction: column; flex: 1; }
+/* room for the two buttons until the script adds them, so nothing below jumps */
+.js .call.now:not(:has(.choose)) { padding-bottom: 8rem; }
 .js .call-answer { display: none; }
 
 .choose { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 2rem; }
@@ -202,7 +204,7 @@ h1 span { display: block; }
   }
   .top { padding-top: 1.75rem; justify-content: space-between; }
   .pitch { align-self: center; padding-block: 2rem; }
-  h1 { font-size: clamp(3rem, 5vw, 5rem); }
+  h1 { font-size: clamp(2.5rem, min(4.15vw, 9svh), 5rem); }
   .products { grid-template-columns: auto auto; justify-content: start; gap: 0 2.5rem; padding-block: 0 1.75rem; }
   .calls { display: flex; }
   .calls-in { flex: 1; gap: clamp(1.75rem, 6svh, 4rem); padding: 1.75rem var(--gutter); }
@@ -247,7 +249,7 @@ h2 {
 .phones img + img { margin-top: 18%; }
 
 .decisions { display: grid; gap: 2.25rem; margin-top: 1.75rem; }
-.decisions h4 { margin: 0; font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem); font-weight: 750; font-stretch: 110%; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+.decisions h4, .path h3 { margin: 0; font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem); font-weight: 750; font-stretch: 110%; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
 .decisions p { margin-top: 0.75rem; }
 .cove .case-open + .wrap { margin-top: clamp(4rem, 8vw, 7rem); }
 
@@ -268,11 +270,22 @@ h2 {
 .skills { padding-block: clamp(4rem, 9vw, 8rem); }
 .skills .big { margin-top: 1.25rem; color: var(--ink-soft); }
 .skills .part { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.skills .part + p { max-width: 38rem; margin-top: 0.75rem; color: var(--ink-soft); }
 .skills dl { margin-top: 0.75rem; }
 .skills dl div { display: grid; gap: 0.35rem; padding-block: 1.25rem; border-bottom: 1px solid #c9cadc; }
 .skills dl div:last-child { border-bottom: 0; }
 .skills dt { font-size: 1.375rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.012em; }
 .skills dd { max-width: 38rem; color: var(--ink-soft); }
+
+/* The years widen as the work does: narrow is a no on this page, wide is a yes */
+.path { padding-top: clamp(4rem, 9vw, 8rem); }
+.path .big { max-width: 22em; margin-top: 1.25rem; }
+.path ol { display: grid; gap: 2.5rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.path li { display: grid; gap: 0.75rem; }
+.path div p { max-width: var(--measure); margin-top: 0.4rem; }
+.year { font-size: clamp(3.25rem, 2.2rem + 3.6vw, 5.5rem); font-weight: 780; font-stretch: 70%; line-height: 0.8; letter-spacing: -0.02em; }
+.path li:nth-child(2) .year { font-stretch: 94%; }
+.path li:nth-child(3) .year { font-stretch: 118%; }
 
 .frontend { padding-block: clamp(4rem, 9vw, 8rem); }
 .front-open { display: grid; gap: 2.5rem; }
@@ -323,7 +336,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.
 footer a { display: inline-block; padding-block: 0.2rem; }
 
 @media (min-width: 48rem) {
-  .decisions li { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .decisions li, .path li { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
   .decisions p { margin-top: 0.2rem; }
   .shots { grid-template-columns: repeat(4, 1fr); }
   .split, .sock-open, .front-open { grid-template-columns: 1fr 1fr; gap: 2rem; }
