@@ -1,0 +1,2 @@
+# Keep PDF files byte for byte: changed line endings break them
+*.pdf binary
