@@ -85,7 +85,7 @@ main:focus { outline: none; }
   padding: 1.25rem var(--gutter) 0;
 }
 .name { font-size: 1.25rem; font-weight: 750; font-stretch: 108%; text-decoration: none; }
-.top ul { display: flex; flex-wrap: wrap; gap: 0 clamp(0.875rem, 4vw, 1.25rem); }
+.top ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .top nav a {
   display: inline-block;
   padding: 0.5rem 0;
@@ -95,6 +95,15 @@ main:focus { outline: none; }
   white-space: nowrap;
 }
 .top nav a:hover, .name:hover { text-decoration: underline; }
+/* on a phone the five links share one row, edge to edge, also while the web font is loading */
+@media (max-width: 28rem) {
+  .top nav { width: 100%; }
+  .top ul { justify-content: space-between; column-gap: 0.5rem; }
+}
+@media (max-width: 22.4rem) {
+  .top ul { column-gap: 0.375rem; }
+  .top nav a { font-size: 0.875rem; }
+}
 
 .pitch { grid-area: pitch; padding: 2.25rem var(--gutter) 2.5rem; }
 h1 {
